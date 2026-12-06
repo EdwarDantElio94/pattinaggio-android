@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "pattinaggio-android"
-include(":app")
+include(":app", ":core")

@@ -1,0 +1,3996 @@
+{
+ "expected_version": 1,
+ "project": {
+  "schema_version": 1,
+  "video_name": "CASSY_2Lo.mp4",
+  "created_at": "2026-10-05T07:58:06.016462+00:00"
+ },
+ "fps": 59.96740901683867,
+ "width": 464,
+ "height": 832,
+ "n_frames": 184,
+ "angle_names": [
+  "ginocchio_sx",
+  "ginocchio_dx",
+  "gomito_sx",
+  "gomito_dx",
+  "anca_sx",
+  "anca_dx",
+  "gomito_busto_sx",
+  "gomito_busto_dx",
+  "inclinazione_busto"
+ ],
+ "jumps": [
+  {
+   "name": "1Lo",
+   "takeoff_frame": 74,
+   "landing_frame": 98,
+   "flight_time_s": 0.40021739130434786,
+   "height_cm": 19.64133188208885,
+   "height_margin_cm": 3.2735553136814746,
+   "height_margin_pct": 16.666666666666664,
+   "height_text": "20 cm (\u00b13 cm, \u00b117%)",
+   "trajectory": {
+    "points": [
+     [
+      74,
+      175.7725092569987,
+      422.66347948710126
+     ],
+     [
+      75,
+      176.60182722409564,
+      421.1627245346705
+     ],
+     [
+      76,
+      177.74591358502704,
+      417.2538253068924
+     ],
+     [
+      77,
+      179.01254526774088,
+      415.3160227139791
+     ],
+     [
+      78,
+      179.34039688110352,
+      413.34244537353516
+     ],
+     [
+      79,
+      180.8177884419759,
+      412.4071705341339
+     ],
+     [
+      80,
+      182.0569130976995,
+      411.4716351528962
+     ],
+     [
+      81,
+      182.31670096185474,
+      410.5422977606455
+     ],
+     [
+      82,
+      183.0044781366984,
+      411.25887147585547
+     ],
+     [
+      83,
+      184.3877758185069,
+      414.142785012722
+     ],
+     [
+      84,
+      185.0384601354599,
+      414.2544152736664
+     ],
+     [
+      85,
+      186.18179277578992,
+      415.77352899312973
+     ],
+     [
+      86,
+      186.90132212638855,
+      417.43045377731323
+     ],
+     [
+      87,
+      187.11661553382874,
+      420.24624168872833
+     ],
+     [
+      88,
+      188.0847315788269,
+      420.4184185266495
+     ],
+     [
+      89,
+      188.82159627808466,
+      422.6649901866913
+     ],
+     [
+      90,
+      190.05928846200305,
+      424.86196210980415
+     ],
+     [
+      91,
+      192.39682620101505,
+      425.84424701333046
+     ],
+     [
+      92,
+      193.8344884448581,
+      427.89364594221115
+     ],
+     [
+      93,
+      195.96221775478784,
+      431.71271044015884
+     ],
+     [
+      94,
+      197.08336122830707,
+      434.81483167409897
+     ],
+     [
+      95,
+      197.55360825856528,
+      435.20655671755475
+     ],
+     [
+      96,
+      196.20222568511963,
+      434.48354085286456
+     ],
+     [
+      97,
+      196.12653146849738,
+      435.52459402879083
+     ],
+     [
+      98,
+      194.84622065226236,
+      436.99816385904944
+     ]
+    ],
+    "n_flight_frames": 25,
+    "has_parabola": true,
+    "x_coef": [
+     0.9328137214774745,
+     106.86866536315712
+    ],
+    "y_coef": [
+     0.0908829200458636,
+     -14.662594466045563,
+     1005.9947179157853
+    ],
+    "rms_px": 2.856052249780894,
+    "fit_reason": ""
+   }
+  },
+  {
+   "name": "2Lo",
+   "takeoff_frame": 126,
+   "landing_frame": 147,
+   "flight_time_s": 0.35019021739130435,
+   "height_cm": 15.037894722224273,
+   "height_margin_cm": 2.864360899471291,
+   "height_margin_pct": 19.04761904761905,
+   "height_text": "15 cm (\u00b13 cm, \u00b119%)",
+   "trajectory": {
+    "points": [
+     [
+      126,
+      231.25138088067374,
+      434.46480317910516
+     ],
+     [
+      127,
+      232.16510126325818,
+      433.52633917331696
+     ],
+     [
+      128,
+      231.95502984523773,
+      432.26472866535187
+     ],
+     [
+      129,
+      232.1150579187605,
+      429.88075902064645
+     ],
+     [
+      130,
+      232.87568593025208,
+      427.92152482271194
+     ],
+     [
+      131,
+      232.94857565561932,
+      426.62699262301123
+     ],
+     [
+      132,
+      234.46538174152374,
+      424.1628170013428
+     ],
+     [
+      133,
+      235.91694736480713,
+      422.7137956519922
+     ],
+     [
+      134,
+      237.70169178644818,
+      425.5949651002884
+     ],
+     [
+      135,
+      238.22699242168002,
+      418.02297431230545
+     ],
+     [
+      136,
+      236.62091000874838,
+      419.3153896331787
+     ],
+     [
+      137,
+      236.805180033048,
+      419.7445935805639
+     ],
+     [
+      138,
+      237.26475779215497,
+      421.72054799397785
+     ],
+     [
+      139,
+      237.27674108081393,
+      424.51300621032715
+     ],
+     [
+      140,
+      236.5988697608312,
+      428.52643632888794
+     ],
+     [
+      141,
+      235.85337038834888,
+      430.47438744703925
+     ],
+     [
+      142,
+      234.73113703727722,
+      430.8020865817865
+     ],
+     [
+      143,
+      234.42995092603897,
+      432.6701413194338
+     ],
+     [
+      144,
+      234.77171028984918,
+      435.59185206890106
+     ],
+     [
+      145,
+      236.11948661009473,
+      436.66934021313983
+     ],
+     [
+      146,
+      236.5950481096903,
+      438.7268249988556
+     ],
+     [
+      147,
+      237.16342576344806,
+      443.51449038585025
+     ]
+    ],
+    "n_flight_frames": 22,
+    "has_parabola": true,
+    "x_coef": [
+     0.2096099777154052,
+     206.56334861496563
+    ],
+    "y_coef": [
+     0.16119983394814258,
+     -43.634511047651436,
+     3375.081803894638
+    ],
+    "rms_px": 2.5166836300787865,
+    "fit_reason": ""
+   }
+  }
+ ],
+ "frames": [
+  {
+   "frame_number": 0,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 156.99713185040136,
+    "ginocchio_dx": 115.86254845546888,
+    "gomito_sx": 179.0704454058307,
+    "gomito_dx": 175.20479043582668,
+    "anca_sx": 131.6360805341187,
+    "anca_dx": 127.22617911165725,
+    "gomito_busto_sx": 53.77096327786207,
+    "gomito_busto_dx": 44.88665560326369,
+    "inclinazione_busto": 30.804010906140547
+   },
+   "skate_point": [
+    314.9083304802577,
+    405.0263103991747
+   ]
+  },
+  {
+   "frame_number": 1,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 154.45058805607135,
+    "ginocchio_dx": 116.6361945643512,
+    "gomito_sx": 178.99221528756416,
+    "gomito_dx": 174.13709621136746,
+    "anca_sx": 128.54809428527787,
+    "anca_dx": 129.01655588448543,
+    "gomito_busto_sx": 55.012588467514874,
+    "gomito_busto_dx": 45.39423030404778,
+    "inclinazione_busto": 30.26767274122697
+   },
+   "skate_point": [
+    312.39496926466626,
+    405.20182870825136
+   ]
+  },
+  {
+   "frame_number": 2,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 155.14322128520809,
+    "ginocchio_dx": 116.37056252452044,
+    "gomito_sx": 176.70785302347664,
+    "gomito_dx": 173.49618118307603,
+    "anca_sx": 129.92003076350642,
+    "anca_dx": 130.04521554035696,
+    "gomito_busto_sx": 52.67859942251878,
+    "gomito_busto_dx": 44.04888735505227,
+    "inclinazione_busto": 29.399844589360576
+   },
+   "skate_point": [
+    309.90423896577624,
+    405.00282983978593
+   ]
+  },
+  {
+   "frame_number": 3,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 157.67833377630188,
+    "ginocchio_dx": 115.0896421610373,
+    "gomito_sx": 177.86412484778782,
+    "gomito_dx": 173.715220061663,
+    "anca_sx": 135.1648070764294,
+    "anca_dx": 127.9000576438319,
+    "gomito_busto_sx": 49.20163983122909,
+    "gomito_busto_dx": 42.60340409693735,
+    "inclinazione_busto": 28.24973601259215
+   },
+   "skate_point": [
+    306.8829899628957,
+    405.9054940293232
+   ]
+  },
+  {
+   "frame_number": 4,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 158.4776257572141,
+    "ginocchio_dx": 114.94250059666274,
+    "gomito_sx": 177.77164587632464,
+    "gomito_dx": 176.7905751706802,
+    "anca_sx": 135.89694034704087,
+    "anca_dx": 128.96827202921244,
+    "gomito_busto_sx": 48.46026829395178,
+    "gomito_busto_dx": 43.40787220112915,
+    "inclinazione_busto": 27.60667835491896
+   },
+   "skate_point": [
+    304.88030813799963,
+    405.25850789745647
+   ]
+  },
+  {
+   "frame_number": 5,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 156.76565907071856,
+    "ginocchio_dx": 118.43295920169152,
+    "gomito_sx": 178.44484055790156,
+    "gomito_dx": 173.5583998001256,
+    "anca_sx": 132.06594263008455,
+    "anca_dx": 132.1798452794643,
+    "gomito_busto_sx": 49.34196507459773,
+    "gomito_busto_dx": 45.70345937034539,
+    "inclinazione_busto": 27.33548489011101
+   },
+   "skate_point": [
+    302.671858297454,
+    406.0852121214072
+   ]
+  },
+  {
+   "frame_number": 6,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 160.9249015075545,
+    "ginocchio_dx": 116.84967097104612,
+    "gomito_sx": 179.78463854834516,
+    "gomito_dx": 176.8137850007545,
+    "anca_sx": 139.44310920519615,
+    "anca_dx": 130.0236011010745,
+    "gomito_busto_sx": 45.059901472700325,
+    "gomito_busto_dx": 42.61988285655469,
+    "inclinazione_busto": 26.01014572336785
+   },
+   "skate_point": [
+    300.07850551605225,
+    406.1369549036026
+   ]
+  },
+  {
+   "frame_number": 7,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 145.28077833993592,
+    "ginocchio_dx": 123.8557159815728,
+    "gomito_sx": 178.22596003427944,
+    "gomito_dx": 175.77880248298496,
+    "anca_sx": 132.5253820354683,
+    "anca_dx": 132.52054172904442,
+    "gomito_busto_sx": 44.13103306987064,
+    "gomito_busto_dx": 41.72481711781312,
+    "inclinazione_busto": 25.63523829589098
+   },
+   "skate_point": [
+    297.99404646290674,
+    406.24837842583656
+   ]
+  },
+  {
+   "frame_number": 8,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 154.17523870484004,
+    "ginocchio_dx": 124.6975747135804,
+    "gomito_sx": 176.73005731076861,
+    "gomito_dx": 176.34160068839057,
+    "anca_sx": 133.52784618834968,
+    "anca_dx": 133.4787188259096,
+    "gomito_busto_sx": 43.71427495206228,
+    "gomito_busto_dx": 41.80996620085886,
+    "inclinazione_busto": 25.978174650460662
+   },
+   "skate_point": [
+    296.70823712481393,
+    405.84043923020363
+   ]
+  },
+  {
+   "frame_number": 9,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 154.8546093365138,
+    "ginocchio_dx": 125.1354409145551,
+    "gomito_sx": 173.0178654630963,
+    "gomito_dx": 176.92456537720116,
+    "anca_sx": 134.9726560149814,
+    "anca_dx": 133.45786234788005,
+    "gomito_busto_sx": 41.29644461921509,
+    "gomito_busto_dx": 41.58772913458739,
+    "inclinazione_busto": 25.2777226916987
+   },
+   "skate_point": [
+    294.91577328575977,
+    405.0890067964792
+   ]
+  },
+  {
+   "frame_number": 10,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 156.05553423323033,
+    "ginocchio_dx": 123.33929355512731,
+    "gomito_sx": 175.98212649056248,
+    "gomito_dx": 176.97082080824018,
+    "anca_sx": 140.46554421126217,
+    "anca_dx": 135.5856264148077,
+    "gomito_busto_sx": 39.16361449790978,
+    "gomito_busto_dx": 43.990333874354306,
+    "inclinazione_busto": 22.948937280923275
+   },
+   "skate_point": [
+    292.9599281549454,
+    404.1527963876724
+   ]
+  },
+  {
+   "frame_number": 11,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 154.76499248138217,
+    "ginocchio_dx": 120.94699780454285,
+    "gomito_sx": 176.42723864635713,
+    "gomito_dx": 178.0125113873262,
+    "anca_sx": 140.39413140358437,
+    "anca_dx": 134.7772723316798,
+    "gomito_busto_sx": 39.95013578410527,
+    "gomito_busto_dx": 43.562406816498715,
+    "inclinazione_busto": 22.90984532916813
+   },
+   "skate_point": [
+    289.8336769541105,
+    404.90937079985935
+   ]
+  },
+  {
+   "frame_number": 12,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 152.99788383830762,
+    "ginocchio_dx": 121.37940367881215,
+    "gomito_sx": 179.26162273188336,
+    "gomito_dx": 178.41345603344905,
+    "anca_sx": 139.46855611620603,
+    "anca_dx": 138.1131440349043,
+    "gomito_busto_sx": 40.69412311281171,
+    "gomito_busto_dx": 44.42318718393823,
+    "inclinazione_busto": 22.235898575673705
+   },
+   "skate_point": [
+    286.54398160510596,
+    406.92400769889355
+   ]
+  },
+  {
+   "frame_number": 13,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 164.20794586936464,
+    "ginocchio_dx": 121.90723546055959,
+    "gomito_sx": 177.7396207802593,
+    "gomito_dx": 179.74670466266218,
+    "anca_sx": 138.85243264509623,
+    "anca_dx": 139.07053653383193,
+    "gomito_busto_sx": 41.62478722928411,
+    "gomito_busto_dx": 44.43299523449303,
+    "inclinazione_busto": 21.194057258185993
+   },
+   "skate_point": [
+    285.94170269701215,
+    406.90771105885506
+   ]
+  },
+  {
+   "frame_number": 14,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 167.86312692164807,
+    "ginocchio_dx": 123.30142108643942,
+    "gomito_sx": 176.2699071289093,
+    "gomito_dx": 176.2288642374675,
+    "anca_sx": 135.79911212596062,
+    "anca_dx": 140.98345633100425,
+    "gomito_busto_sx": 44.113679751830134,
+    "gomito_busto_dx": 46.57428187540058,
+    "inclinazione_busto": 21.25050589615991
+   },
+   "skate_point": [
+    284.30915968947943,
+    405.86571881671745
+   ]
+  },
+  {
+   "frame_number": 15,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 170.72766749028742,
+    "ginocchio_dx": 118.91789259415751,
+    "gomito_sx": 175.8117227444394,
+    "gomito_dx": 175.61851098305033,
+    "anca_sx": 135.0121898971155,
+    "anca_dx": 138.39156377083737,
+    "gomito_busto_sx": 45.24261436009899,
+    "gomito_busto_dx": 44.94553692782311,
+    "inclinazione_busto": 21.194057254229875
+   },
+   "skate_point": [
+    282.3227382236057,
+    406.3845941523711
+   ]
+  },
+  {
+   "frame_number": 16,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 169.09012546002552,
+    "ginocchio_dx": 121.80188048340541,
+    "gomito_sx": 176.10364445998948,
+    "gomito_dx": 178.11932174631318,
+    "anca_sx": 134.62195494391614,
+    "anca_dx": 142.00464791809975,
+    "gomito_busto_sx": 46.120307203440944,
+    "gomito_busto_dx": 46.7603088416509,
+    "inclinazione_busto": 20.31769578086624
+   },
+   "skate_point": [
+    280.0002572801378,
+    407.2546382496754
+   ]
+  },
+  {
+   "frame_number": 17,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 142.12822314240114,
+    "ginocchio_dx": 156.11256879274168,
+    "gomito_sx": 174.02792349089967,
+    "gomito_dx": 178.2157127897092,
+    "anca_sx": 142.67419269955192,
+    "anca_dx": 138.58331485492297,
+    "gomito_busto_sx": 47.50003620098153,
+    "gomito_busto_dx": 48.20749205692404,
+    "inclinazione_busto": 19.69676636180814
+   },
+   "skate_point": [
+    277.9494325518608,
+    406.4973112344742
+   ]
+  },
+  {
+   "frame_number": 18,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 139.96062885393292,
+    "ginocchio_dx": 154.22778543188332,
+    "gomito_sx": 172.07674071662132,
+    "gomito_dx": 178.42379613137493,
+    "anca_sx": 140.47836584287424,
+    "anca_dx": 133.53837642190442,
+    "gomito_busto_sx": 49.65884680994631,
+    "gomito_busto_dx": 44.70920859291265,
+    "inclinazione_busto": 21.29986295035514
+   },
+   "skate_point": [
+    275.57888716459274,
+    408.3228417634964
+   ]
+  },
+  {
+   "frame_number": 19,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 144.1118322449012,
+    "ginocchio_dx": 157.8701882713579,
+    "gomito_sx": 172.05431956147945,
+    "gomito_dx": 179.09813385150014,
+    "anca_sx": 143.42561553414774,
+    "anca_dx": 135.24040464137664,
+    "gomito_busto_sx": 51.60061078796546,
+    "gomito_busto_dx": 44.89260658561321,
+    "inclinazione_busto": 20.40988320663056
+   },
+   "skate_point": [
+    273.7108459472656,
+    407.56822354098165
+   ]
+  },
+  {
+   "frame_number": 20,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 165.32001081789818,
+    "ginocchio_dx": 173.28210791958364,
+    "gomito_sx": 173.63872425154102,
+    "gomito_dx": 179.19998398551357,
+    "anca_sx": 136.23416702237012,
+    "anca_dx": 141.43005002255282,
+    "gomito_busto_sx": 57.07367307446312,
+    "gomito_busto_dx": 45.09744999449726,
+    "inclinazione_busto": 22.03976808844212
+   },
+   "skate_point": [
+    283.05296313762665,
+    407.77316468954086
+   ]
+  },
+  {
+   "frame_number": 21,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 144.19272363698803,
+    "ginocchio_dx": 175.71820973234372,
+    "gomito_sx": 174.44036715477964,
+    "gomito_dx": 170.17691920821517,
+    "anca_sx": 143.79935974490945,
+    "anca_dx": 142.41149285917896,
+    "gomito_busto_sx": 58.263444031403594,
+    "gomito_busto_dx": 45.10286484372397,
+    "inclinazione_busto": 22.484530526193296
+   },
+   "skate_point": [
+    269.5543837944667,
+    408.2072795232137
+   ]
+  },
+  {
+   "frame_number": 22,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 175.82047123387022,
+    "ginocchio_dx": 120.90362126128107,
+    "gomito_sx": 176.06420883187874,
+    "gomito_dx": 179.51082700215787,
+    "anca_sx": 127.10590994114258,
+    "anca_dx": 138.6712171378532,
+    "gomito_busto_sx": 64.28028864495018,
+    "gomito_busto_dx": 40.262077071232554,
+    "inclinazione_busto": 25.253163394573825
+   },
+   "skate_point": [
+    266.57609780629474,
+    408.94436947504676
+   ]
+  },
+  {
+   "frame_number": 23,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 162.73926833670984,
+    "ginocchio_dx": 127.418618519802,
+    "gomito_sx": 176.30805379785946,
+    "gomito_dx": 175.34310156492666,
+    "anca_sx": 114.73285157232543,
+    "anca_dx": 141.0944025753143,
+    "gomito_busto_sx": 67.43203431508302,
+    "gomito_busto_dx": 40.432872079490785,
+    "inclinazione_busto": 26.56505117707799
+   },
+   "skate_point": [
+    264.17264960209525,
+    409.4160082936287
+   ]
+  },
+  {
+   "frame_number": 24,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 158.04381657150776,
+    "ginocchio_dx": 170.6438880225613,
+    "gomito_sx": 173.5504652961579,
+    "gomito_dx": 174.1588999475124,
+    "anca_sx": 134.67028025169253,
+    "anca_dx": 129.16646291537396,
+    "gomito_busto_sx": 70.85941773884066,
+    "gomito_busto_dx": 42.35677791751715,
+    "inclinazione_busto": 26.998554477493645
+   },
+   "skate_point": [
+    275.49586878220236,
+    410.3458477258682
+   ]
+  },
+  {
+   "frame_number": 25,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 144.17340240450264,
+    "ginocchio_dx": 145.00668305231548,
+    "gomito_sx": 175.04751422109112,
+    "gomito_dx": 176.03299615879845,
+    "anca_sx": 143.35637015049605,
+    "anca_dx": 117.44297720145279,
+    "gomito_busto_sx": 71.37034260614057,
+    "gomito_busto_dx": 40.699216739064255,
+    "inclinazione_busto": 25.141846330444807
+   },
+   "skate_point": [
+    259.760534286499,
+    410.04124768575036
+   ]
+  },
+  {
+   "frame_number": 26,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 142.24952478517665,
+    "ginocchio_dx": 141.63904671112866,
+    "gomito_sx": 170.71766951805506,
+    "gomito_dx": 179.17762900888215,
+    "anca_sx": 140.20543190368,
+    "anca_dx": 115.47151164264032,
+    "gomito_busto_sx": 71.94006460823452,
+    "gomito_busto_dx": 38.94420606542172,
+    "inclinazione_busto": 25.735736255691226
+   },
+   "skate_point": [
+    257.16460704803467,
+    410.70340307553613
+   ]
+  },
+  {
+   "frame_number": 27,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 145.23242200780442,
+    "ginocchio_dx": 141.64691987908566,
+    "gomito_sx": 174.97688818960634,
+    "gomito_dx": 177.8559994999372,
+    "anca_sx": 145.5413595836278,
+    "anca_dx": 116.52823416204399,
+    "gomito_busto_sx": 74.64127240533188,
+    "gomito_busto_dx": 38.984547169354364,
+    "inclinazione_busto": 24.688312403418482
+   },
+   "skate_point": [
+    254.47735023498535,
+    411.1192684173584
+   ]
+  },
+  {
+   "frame_number": 28,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 140.89485638763992,
+    "ginocchio_dx": 140.95441256809607,
+    "gomito_sx": 172.81217747936114,
+    "gomito_dx": 174.56793545993852,
+    "anca_sx": 139.04749899159756,
+    "anca_dx": 114.61250942738258,
+    "gomito_busto_sx": 77.10795124699285,
+    "gomito_busto_dx": 38.6668501087039,
+    "inclinazione_busto": 25.69497188116684
+   },
+   "skate_point": [
+    252.31915787855783,
+    412.1012786229452
+   ]
+  },
+  {
+   "frame_number": 29,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 138.17035748156817,
+    "ginocchio_dx": 139.00512093072976,
+    "gomito_sx": 170.49254618111294,
+    "gomito_dx": 177.42753327719544,
+    "anca_sx": 136.14039768806197,
+    "anca_dx": 112.10723062861221,
+    "gomito_busto_sx": 79.95859927671309,
+    "gomito_busto_dx": 34.62124087437562,
+    "inclinazione_busto": 26.36656774641459
+   },
+   "skate_point": [
+    250.20037088791528,
+    412.6457484761874
+   ]
+  },
+  {
+   "frame_number": 30,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 138.9865994234632,
+    "ginocchio_dx": 139.204248156116,
+    "gomito_sx": 173.94345616771886,
+    "gomito_dx": 174.7866138176564,
+    "anca_sx": 135.75228088869554,
+    "anca_dx": 111.38829086080992,
+    "gomito_busto_sx": 84.27797838319418,
+    "gomito_busto_dx": 33.05701361239687,
+    "inclinazione_busto": 27.23125114726113
+   },
+   "skate_point": [
+    248.3332977294922,
+    413.34373474121094
+   ]
+  },
+  {
+   "frame_number": 31,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 134.73596601874084,
+    "ginocchio_dx": 138.03746532461327,
+    "gomito_sx": 169.35553061560282,
+    "gomito_dx": 172.130144436236,
+    "anca_sx": 132.15997885121527,
+    "anca_dx": 110.74138411417466,
+    "gomito_busto_sx": 84.92186275829373,
+    "gomito_busto_dx": 31.078577579793652,
+    "inclinazione_busto": 27.621074983075545
+   },
+   "skate_point": [
+    246.38602511088052,
+    413.62901306152344
+   ]
+  },
+  {
+   "frame_number": 32,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 130.25540188696158,
+    "ginocchio_dx": 135.539777784609,
+    "gomito_sx": 168.01458588092024,
+    "gomito_dx": 157.9400266998185,
+    "anca_sx": 126.51979495519862,
+    "anca_dx": 109.77093725537571,
+    "gomito_busto_sx": 88.98434384772085,
+    "gomito_busto_dx": 32.88512678951683,
+    "inclinazione_busto": 28.68125342670149
+   },
+   "skate_point": [
+    244.6552016735077,
+    412.9312447706858
+   ]
+  },
+  {
+   "frame_number": 33,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 130.71056024813583,
+    "ginocchio_dx": 132.49112083067305,
+    "gomito_sx": 170.58136261703444,
+    "gomito_dx": 150.27687541267466,
+    "anca_sx": 129.13075781253062,
+    "anca_dx": 108.58126749996471,
+    "gomito_busto_sx": 89.76523065414017,
+    "gomito_busto_dx": 23.448667746725004,
+    "inclinazione_busto": 27.850101080424672
+   },
+   "skate_point": [
+    242.4363308151563,
+    412.94140124320984
+   ]
+  },
+  {
+   "frame_number": 34,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 129.8505888569965,
+    "ginocchio_dx": 134.84683305965106,
+    "gomito_sx": 172.0935170671072,
+    "gomito_dx": 155.1572857161686,
+    "anca_sx": 128.96321308430709,
+    "anca_dx": 110.4803573118093,
+    "gomito_busto_sx": 89.96123425523002,
+    "gomito_busto_dx": 19.179008025810845,
+    "inclinazione_busto": 27.582029207797117
+   },
+   "skate_point": [
+    241.0742562611898,
+    413.32247245311737
+   ]
+  },
+  {
+   "frame_number": 35,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 126.22809227945811,
+    "ginocchio_dx": 138.6011342457315,
+    "gomito_sx": 161.96604862841633,
+    "gomito_dx": 152.91069785987864,
+    "anca_sx": 123.3234900745954,
+    "anca_dx": 117.66118428194221,
+    "gomito_busto_sx": 89.92505065625068,
+    "gomito_busto_dx": 15.459448750608903,
+    "inclinazione_busto": 27.14597798042426
+   },
+   "skate_point": [
+    239.26559880044726,
+    413.5567282636961
+   ]
+  },
+  {
+   "frame_number": 36,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 126.84419713887605,
+    "ginocchio_dx": 138.87805403731326,
+    "gomito_sx": 158.07041224982444,
+    "gomito_dx": 158.02605188207835,
+    "anca_sx": 125.34937719585997,
+    "anca_dx": 112.0332192055793,
+    "gomito_busto_sx": 87.52611328036002,
+    "gomito_busto_dx": 12.522662824825721,
+    "inclinazione_busto": 27.880284438052758
+   },
+   "skate_point": [
+    237.7199093500773,
+    413.63785231113434
+   ]
+  },
+  {
+   "frame_number": 37,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 125.61141122658832,
+    "ginocchio_dx": 135.44115224086767,
+    "gomito_sx": 165.60300712569443,
+    "gomito_dx": 153.1119548680121,
+    "anca_sx": 137.85616306704958,
+    "anca_dx": 105.41742925899447,
+    "gomito_busto_sx": 85.39611609195346,
+    "gomito_busto_dx": 14.654176861125235,
+    "inclinazione_busto": 23.134333591601298
+   },
+   "skate_point": [
+    236.0771210193634,
+    413.19003707170486
+   ]
+  },
+  {
+   "frame_number": 38,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 131.70451580012582,
+    "ginocchio_dx": 135.73171182711144,
+    "gomito_sx": 173.5796128411854,
+    "gomito_dx": 45.06639137180705,
+    "anca_sx": 150.02400386756634,
+    "anca_dx": 103.42128750363233,
+    "gomito_busto_sx": 83.55202700821181,
+    "gomito_busto_dx": 16.052667657303072,
+    "inclinazione_busto": 20.116725168455535
+   },
+   "skate_point": [
+    233.95042252540588,
+    413.6449845631917
+   ]
+  },
+  {
+   "frame_number": 39,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 137.67005039382795,
+    "ginocchio_dx": 158.71442576065235,
+    "gomito_sx": 168.28053317416303,
+    "gomito_dx": 131.48705800227322,
+    "anca_sx": 107.83408247139539,
+    "anca_dx": 136.7956976080362,
+    "gomito_busto_sx": 82.66464894545672,
+    "gomito_busto_dx": 57.00761697612721,
+    "inclinazione_busto": 21.22765042722992
+   },
+   "skate_point": [
+    248.13514301511975,
+    414.00482137997943
+   ]
+  },
+  {
+   "frame_number": 40,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 127.32758670197286,
+    "ginocchio_dx": 138.76271849219427,
+    "gomito_sx": 174.04205262737045,
+    "gomito_dx": 166.35351813939837,
+    "anca_sx": 145.0683761269497,
+    "anca_dx": 98.7992977036811,
+    "gomito_busto_sx": 90.85931211508246,
+    "gomito_busto_dx": 90.66522133884773,
+    "inclinazione_busto": 22.029451963802327
+   },
+   "skate_point": [
+    229.8097505569458,
+    414.94609689712524
+   ]
+  },
+  {
+   "frame_number": 41,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 123.68308959646691,
+    "ginocchio_dx": 138.92205347855494,
+    "gomito_sx": 179.71752515052805,
+    "gomito_dx": 168.55715895487384,
+    "anca_sx": 138.0797284012059,
+    "anca_dx": 93.83408999899808,
+    "gomito_busto_sx": 95.21216071802975,
+    "gomito_busto_dx": 100.3936336724558,
+    "inclinazione_busto": 25.694971881166673
+   },
+   "skate_point": [
+    227.48942971229553,
+    413.72385629018146
+   ]
+  },
+  {
+   "frame_number": 42,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 119.6549527390234,
+    "ginocchio_dx": 141.86034761235933,
+    "gomito_sx": 109.0483475192835,
+    "gomito_dx": 9.238914481915861,
+    "anca_sx": 139.63904470089855,
+    "anca_dx": 96.10750855984546,
+    "gomito_busto_sx": 97.46401972410729,
+    "gomito_busto_dx": 106.46805227412287,
+    "inclinazione_busto": 23.179485552864655
+   },
+   "skate_point": [
+    224.93210190534592,
+    414.1814948121706
+   ]
+  },
+  {
+   "frame_number": 43,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 117.75454480083546,
+    "ginocchio_dx": 141.61425514229882,
+    "gomito_sx": 116.67926188197961,
+    "gomito_dx": 70.92208875451237,
+    "anca_sx": 134.20441284727198,
+    "anca_dx": 91.73179596691578,
+    "gomito_busto_sx": 108.22014718310929,
+    "gomito_busto_dx": 117.27478891971055,
+    "inclinazione_busto": 26.945748428504753
+   },
+   "skate_point": [
+    222.26578569412231,
+    413.9744704961777
+   ]
+  },
+  {
+   "frame_number": 44,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 135.68400743508954,
+    "ginocchio_dx": 153.25072367554466,
+    "gomito_sx": 130.29870673357584,
+    "gomito_dx": 98.12414872117031,
+    "anca_sx": 98.02215140512408,
+    "anca_dx": 130.81323968412445,
+    "gomito_busto_sx": 104.12726069168413,
+    "gomito_busto_dx": 121.8071334161288,
+    "inclinazione_busto": 26.44103453198041
+   },
+   "skate_point": [
+    236.67316031455994,
+    414.54733840624493
+   ]
+  },
+  {
+   "frame_number": 45,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 139.29330738519616,
+    "ginocchio_dx": 152.46616556206655,
+    "gomito_sx": 110.49719132839061,
+    "gomito_dx": 103.50367806245684,
+    "anca_sx": 99.21142515144707,
+    "anca_dx": 128.06780845471985,
+    "gomito_busto_sx": 80.22980063473528,
+    "gomito_busto_dx": 82.31901549822668,
+    "inclinazione_busto": 28.916608750505386
+   },
+   "skate_point": [
+    233.71363067626956,
+    414.5434926748276
+   ]
+  },
+  {
+   "frame_number": 46,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 137.39601766064598,
+    "ginocchio_dx": 122.53627085579325,
+    "gomito_sx": 118.1327528763741,
+    "gomito_dx": 1.4688007129106084,
+    "anca_sx": 96.6718246781505,
+    "anca_dx": 127.39698453803031,
+    "gomito_busto_sx": 82.7801817409695,
+    "gomito_busto_dx": 81.43085592398995,
+    "inclinazione_busto": 29.4812513078204
+   },
+   "skate_point": [
+    213.31843015882703,
+    414.88018510739005
+   ]
+  },
+  {
+   "frame_number": 47,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 136.59029659852573,
+    "ginocchio_dx": 122.407750772025,
+    "gomito_sx": 145.4077113124901,
+    "gomito_dx": 11.371474641022234,
+    "anca_sx": 96.0041121239762,
+    "anca_dx": 124.81695058873166,
+    "gomito_busto_sx": 76.99168055425976,
+    "gomito_busto_dx": 102.82610706849825,
+    "inclinazione_busto": 30.205078464921005
+   },
+   "skate_point": [
+    210.7434859275818,
+    414.9415764808655
+   ]
+  },
+  {
+   "frame_number": 48,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 134.48784273788084,
+    "ginocchio_dx": 125.18975626887692,
+    "gomito_sx": 146.19637831358884,
+    "gomito_dx": 22.282173193902203,
+    "anca_sx": 93.21862377146942,
+    "anca_dx": 124.99202175846183,
+    "gomito_busto_sx": 78.69006572638395,
+    "gomito_busto_dx": 93.09675059001235,
+    "inclinazione_busto": 32.7800296225681
+   },
+   "skate_point": [
+    207.32629979981317,
+    415.3469383120537
+   ]
+  },
+  {
+   "frame_number": 49,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 130.21513478609998,
+    "ginocchio_dx": 123.622897826959,
+    "gomito_sx": 153.19546942538088,
+    "gomito_dx": 8.603491863439837,
+    "anca_sx": 90.35497160486663,
+    "anca_dx": 124.22893310427989,
+    "gomito_busto_sx": 83.18733810954812,
+    "gomito_busto_dx": 102.28770876756157,
+    "inclinazione_busto": 32.82451368543535
+   },
+   "skate_point": [
+    204.11812657117844,
+    415.49790769815445
+   ]
+  },
+  {
+   "frame_number": 50,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 129.79288363710276,
+    "ginocchio_dx": 124.66834119007171,
+    "gomito_sx": 155.21191081459455,
+    "gomito_dx": 17.88755357204348,
+    "anca_sx": 89.94465514446459,
+    "anca_dx": 124.74830510219276,
+    "gomito_busto_sx": 74.2036417197248,
+    "gomito_busto_dx": 110.16839895315506,
+    "inclinazione_busto": 32.932231041346725
+   },
+   "skate_point": [
+    200.79699828227362,
+    416.49750830729806
+   ]
+  },
+  {
+   "frame_number": 51,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 123.09573428450825,
+    "ginocchio_dx": 130.61447214696003,
+    "gomito_sx": 16.52204838315966,
+    "gomito_dx": 4.76364169072622,
+    "anca_sx": 85.86489840348102,
+    "anca_dx": 131.42794782077294,
+    "gomito_busto_sx": 57.037057419263576,
+    "gomito_busto_dx": 108.29949805986043,
+    "inclinazione_busto": 32.31730963619556
+   },
+   "skate_point": [
+    197.51865589618683,
+    416.91539907455444
+   ]
+  },
+  {
+   "frame_number": 52,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 121.8867200954909,
+    "ginocchio_dx": 133.53079293160732,
+    "gomito_sx": 14.703551823761554,
+    "gomito_dx": 14.972875766786908,
+    "anca_sx": 86.49877433251741,
+    "anca_dx": 134.38788106071195,
+    "gomito_busto_sx": 55.76109918435268,
+    "gomito_busto_dx": 104.42714428054968,
+    "inclinazione_busto": 32.82486545009495
+   },
+   "skate_point": [
+    194.25361865758896,
+    417.3421066403389
+   ]
+  },
+  {
+   "frame_number": 53,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 119.1756969027722,
+    "ginocchio_dx": 139.8645154291332,
+    "gomito_sx": 89.00773870335155,
+    "gomito_dx": 156.7866288922143,
+    "anca_sx": 86.1123085442604,
+    "anca_dx": 144.07336032167856,
+    "gomito_busto_sx": 110.32194636545016,
+    "gomito_busto_dx": 107.56549299292891,
+    "inclinazione_busto": 31.815322906002418
+   },
+   "skate_point": [
+    190.69138548109265,
+    418.2527845799923
+   ]
+  },
+  {
+   "frame_number": 54,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 124.17725998099564,
+    "ginocchio_dx": 142.38785486018796,
+    "gomito_sx": 179.67629848631597,
+    "gomito_dx": 161.4520424622387,
+    "anca_sx": 95.3512000285069,
+    "anca_dx": 146.75586366320334,
+    "gomito_busto_sx": 56.34935690905489,
+    "gomito_busto_dx": 103.13790264381127,
+    "inclinazione_busto": 31.229349171247176
+   },
+   "skate_point": [
+    187.53485171000165,
+    418.73687863349915
+   ]
+  },
+  {
+   "frame_number": 55,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 139.34639843851144,
+    "ginocchio_dx": 144.39927235619749,
+    "gomito_sx": 24.178856114585688,
+    "gomito_dx": 13.392204836286732,
+    "anca_sx": 111.46833650772662,
+    "anca_dx": 151.7781605905141,
+    "gomito_busto_sx": 51.3610731361676,
+    "gomito_busto_dx": 42.389663006493365,
+    "inclinazione_busto": 29.439669371065577
+   },
+   "skate_point": [
+    183.9659662379159,
+    419.98318128784496
+   ]
+  },
+  {
+   "frame_number": 56,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 152.0391023660976,
+    "ginocchio_dx": 145.71312302279105,
+    "gomito_sx": 170.07435798161478,
+    "gomito_dx": 168.48343758377166,
+    "anca_sx": 129.65018255327377,
+    "anca_dx": 151.84839511486354,
+    "gomito_busto_sx": 52.33238144319547,
+    "gomito_busto_dx": 104.42077312751098,
+    "inclinazione_busto": 29.054604099077146
+   },
+   "skate_point": [
+    181.0088119506836,
+    422.3086943626404
+   ]
+  },
+  {
+   "frame_number": 57,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 146.87163780658673,
+    "ginocchio_dx": 155.0100482546423,
+    "gomito_sx": 172.7154578505104,
+    "gomito_dx": 172.2366734210178,
+    "anca_sx": 130.084657112842,
+    "anca_dx": 162.3679729934646,
+    "gomito_busto_sx": 49.15115985265819,
+    "gomito_busto_dx": 89.14681244182925,
+    "inclinazione_busto": 26.438988059239332
+   },
+   "skate_point": [
+    178.22506773471832,
+    421.458070397377
+   ]
+  },
+  {
+   "frame_number": 58,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 147.33638836888346,
+    "ginocchio_dx": 160.98061753708117,
+    "gomito_sx": 174.63281399363163,
+    "gomito_dx": 163.23404637215788,
+    "anca_sx": 133.6638760791487,
+    "anca_dx": 168.4654759921025,
+    "gomito_busto_sx": 45.20589859435507,
+    "gomito_busto_dx": 83.45536765226527,
+    "inclinazione_busto": 26.175289142310742
+   },
+   "skate_point": [
+    175.0546883477105,
+    420.6869048873583
+   ]
+  },
+  {
+   "frame_number": 59,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 152.49854843726183,
+    "ginocchio_dx": 166.84775442539305,
+    "gomito_sx": 172.58807344658288,
+    "gomito_dx": 124.69515353123397,
+    "anca_sx": 145.5771509964796,
+    "anca_dx": 171.47528251517193,
+    "gomito_busto_sx": 45.33895332996662,
+    "gomito_busto_dx": 79.41836447905621,
+    "inclinazione_busto": 25.476426289843662
+   },
+   "skate_point": [
+    172.7273512482643,
+    421.0807536840439
+   ]
+  },
+  {
+   "frame_number": 60,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 162.54854822693082,
+    "ginocchio_dx": 169.89953823034438,
+    "gomito_sx": 176.5052860850538,
+    "gomito_dx": 112.70064723164943,
+    "anca_sx": 164.44517019815925,
+    "anca_dx": 171.9961247302807,
+    "gomito_busto_sx": 37.78552672630539,
+    "gomito_busto_dx": 66.66166923286167,
+    "inclinazione_busto": 23.44806183118463
+   },
+   "skate_point": [
+    169.20341368516287,
+    423.6011109650135
+   ]
+  },
+  {
+   "frame_number": 61,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 170.58148873184794,
+    "ginocchio_dx": 175.18696895622003,
+    "gomito_sx": 173.9290386878278,
+    "gomito_dx": 109.76676395411765,
+    "anca_sx": 175.27377830564507,
+    "anca_dx": 175.3829628765104,
+    "gomito_busto_sx": 34.308992606915695,
+    "gomito_busto_dx": 58.67920237529222,
+    "inclinazione_busto": 22.520565602896887
+   },
+   "skate_point": [
+    167.03558999300003,
+    424.64236491918564
+   ]
+  },
+  {
+   "frame_number": 62,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 170.706415150776,
+    "ginocchio_dx": 179.78621077012176,
+    "gomito_sx": 34.66066224643899,
+    "gomito_dx": 108.01325728777054,
+    "anca_sx": 177.8708569662504,
+    "anca_dx": 176.72185159881383,
+    "gomito_busto_sx": 69.73138305541866,
+    "gomito_busto_dx": 48.62825868087576,
+    "inclinazione_busto": 19.476575498931947
+   },
+   "skate_point": [
+    165.73779900868735,
+    423.928942600886
+   ]
+  },
+  {
+   "frame_number": 63,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 171.94307229253843,
+    "ginocchio_dx": 176.48136528275128,
+    "gomito_sx": 150.61584287404884,
+    "gomito_dx": 106.53185568682697,
+    "anca_sx": 162.9938911408999,
+    "anca_dx": 176.4438189057452,
+    "gomito_busto_sx": 23.778660743975347,
+    "gomito_busto_dx": 39.22289360928542,
+    "inclinazione_busto": 17.42426461098497
+   },
+   "skate_point": [
+    164.18300114075345,
+    426.2314479152361
+   ]
+  },
+  {
+   "frame_number": 64,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 165.62505845383592,
+    "ginocchio_dx": 168.59564413599165,
+    "gomito_sx": 140.9641234178173,
+    "gomito_dx": 103.98858161307321,
+    "anca_sx": 155.44954761079268,
+    "anca_dx": 169.29059988711737,
+    "gomito_busto_sx": 17.932599069401153,
+    "gomito_busto_dx": 31.833697882939706,
+    "inclinazione_busto": 14.230334119521599
+   },
+   "skate_point": [
+    163.38694997628528,
+    428.44192763169605
+   ]
+  },
+  {
+   "frame_number": 65,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 159.27746282467805,
+    "ginocchio_dx": 161.7616428629326,
+    "gomito_sx": 136.30329859175913,
+    "gomito_dx": 80.21871043312571,
+    "anca_sx": 151.2725038532254,
+    "anca_dx": 164.27345521641215,
+    "gomito_busto_sx": 15.823311229486933,
+    "gomito_busto_dx": 20.754390062925275,
+    "inclinazione_busto": 13.080738792032353
+   },
+   "skate_point": [
+    163.35971868038177,
+    429.01405465602875
+   ]
+  },
+  {
+   "frame_number": 66,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 152.10678100437187,
+    "ginocchio_dx": 154.91201713813112,
+    "gomito_sx": 132.57859835539148,
+    "gomito_dx": 113.00259659335772,
+    "anca_sx": 146.36332217736344,
+    "anca_dx": 157.3801350519597,
+    "gomito_busto_sx": 14.329050419027801,
+    "gomito_busto_dx": 6.82814968157702,
+    "inclinazione_busto": 10.954062643398357
+   },
+   "skate_point": [
+    163.61681326230365,
+    430.32056144873303
+   ]
+  },
+  {
+   "frame_number": 67,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 138.81213064930802,
+    "ginocchio_dx": 149.65071775828122,
+    "gomito_sx": 124.67953947534224,
+    "gomito_dx": 126.97276248956804,
+    "anca_sx": 133.23783394912402,
+    "anca_dx": 156.0109359904476,
+    "gomito_busto_sx": 20.428203228054667,
+    "gomito_busto_dx": 22.217594269518287,
+    "inclinazione_busto": 9.077053800929443
+   },
+   "skate_point": [
+    164.59098362922668,
+    430.54023575782776
+   ]
+  },
+  {
+   "frame_number": 68,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 132.5423546763507,
+    "ginocchio_dx": 144.17674270397217,
+    "gomito_sx": 112.40960173922849,
+    "gomito_dx": 112.8798573077475,
+    "anca_sx": 129.85558535692292,
+    "anca_dx": 153.23795281269096,
+    "gomito_busto_sx": 18.47482015646417,
+    "gomito_busto_dx": 18.583122604973415,
+    "inclinazione_busto": 7.539444900770091
+   },
+   "skate_point": [
+    166.1356111102634,
+    429.06324323018396
+   ]
+  },
+  {
+   "frame_number": 69,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 119.54500375523457,
+    "ginocchio_dx": 148.51456946766058,
+    "gomito_sx": 113.28108438002775,
+    "gomito_dx": 97.22746317968681,
+    "anca_sx": 114.8118427863989,
+    "anca_dx": 162.51174360134013,
+    "gomito_busto_sx": 29.94246838948751,
+    "gomito_busto_dx": 14.810365877337228,
+    "inclinazione_busto": 4.653351587268386
+   },
+   "skate_point": [
+    167.87234783172607,
+    428.7579939365387
+   ]
+  },
+  {
+   "frame_number": 70,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 122.53424306059644,
+    "ginocchio_dx": 134.23587764697004,
+    "gomito_sx": 96.67988606322238,
+    "gomito_dx": 97.90348871902556,
+    "anca_sx": 129.01910973997474,
+    "anca_dx": 143.48904313015245,
+    "gomito_busto_sx": 14.676393137450017,
+    "gomito_busto_dx": 37.33155848202071,
+    "inclinazione_busto": 3.5035316447844616
+   },
+   "skate_point": [
+    170.0279077688853,
+    427.37613322337467
+   ]
+  },
+  {
+   "frame_number": 71,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 117.44338183877925,
+    "ginocchio_dx": 131.95278973729188,
+    "gomito_sx": 89.3576564725474,
+    "gomito_dx": 80.63761064495907,
+    "anca_sx": 125.35429450562049,
+    "anca_dx": 141.78210751378816,
+    "gomito_busto_sx": 7.86656553905917,
+    "gomito_busto_dx": 34.39810291677485,
+    "inclinazione_busto": 0.9963478655924609
+   },
+   "skate_point": [
+    171.96306975682577,
+    426.4953571061294
+   ]
+  },
+  {
+   "frame_number": 72,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 109.29993727263744,
+    "ginocchio_dx": 142.9772024197939,
+    "gomito_sx": 60.01383829116056,
+    "gomito_dx": 85.24195489970292,
+    "anca_sx": 115.42713435443467,
+    "anca_dx": 157.44218974944843,
+    "gomito_busto_sx": 1.168527988732764,
+    "gomito_busto_dx": 45.43481433170152,
+    "inclinazione_busto": 0.8400538445673468
+   },
+   "skate_point": [
+    173.695929924647,
+    425.73710319399834
+   ]
+  },
+  {
+   "frame_number": 73,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 112.22930619126458,
+    "ginocchio_dx": 139.81913119872112,
+    "gomito_sx": 47.72630914299152,
+    "gomito_dx": 88.813343317004,
+    "anca_sx": 122.86157763044743,
+    "anca_dx": 149.42837806482396,
+    "gomito_busto_sx": 5.889336850157608,
+    "gomito_busto_dx": 61.34745654516777,
+    "inclinazione_busto": 0.6840961607823672
+   },
+   "skate_point": [
+    174.63415654500324,
+    424.3453719814619
+   ]
+  },
+  {
+   "frame_number": 74,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 110.98475211906545,
+    "ginocchio_dx": 150.25511870305778,
+    "gomito_sx": 13.799485396019602,
+    "gomito_dx": 121.89784408604316,
+    "anca_sx": 123.6715969336109,
+    "anca_dx": 161.59856400978168,
+    "gomito_busto_sx": 25.407718108948462,
+    "gomito_busto_dx": 66.5812661100827,
+    "inclinazione_busto": 1.6699578498741603
+   },
+   "skate_point": [
+    175.7725092569987,
+    422.66347948710126
+   ]
+  },
+  {
+   "frame_number": 75,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 115.20062911807688,
+    "ginocchio_dx": 152.42324960420285,
+    "gomito_sx": 3.722015014716299,
+    "gomito_dx": 73.62827182482543,
+    "anca_sx": 130.96263493608325,
+    "anca_dx": 162.241344155676,
+    "gomito_busto_sx": 45.86369004459933,
+    "gomito_busto_dx": 77.45825773327303,
+    "inclinazione_busto": 3.1705784197164832
+   },
+   "skate_point": [
+    176.60182722409564,
+    421.1627245346705
+   ]
+  },
+  {
+   "frame_number": 76,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 119.2007058920592,
+    "ginocchio_dx": 154.63363606785862,
+    "gomito_sx": 7.759886971401811,
+    "gomito_dx": 63.80578999356161,
+    "anca_sx": 133.13321250495534,
+    "anca_dx": 164.92752942976406,
+    "gomito_busto_sx": 64.66658730095665,
+    "gomito_busto_dx": 82.91527482883842,
+    "inclinazione_busto": 2.533558741375502
+   },
+   "skate_point": [
+    177.74591358502704,
+    417.2538253068924
+   ]
+  },
+  {
+   "frame_number": 77,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 127.67568758752269,
+    "ginocchio_dx": 154.30195785270135,
+    "gomito_sx": 88.33261426141289,
+    "gomito_dx": 71.94031924526818,
+    "anca_sx": 136.01882689398244,
+    "anca_dx": 167.3748388220658,
+    "gomito_busto_sx": 67.83210869253759,
+    "gomito_busto_dx": 90.08090986281891,
+    "inclinazione_busto": 2.2025981617658186
+   },
+   "skate_point": [
+    179.01254526774088,
+    415.3160227139791
+   ]
+  },
+  {
+   "frame_number": 78,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 141.76259338319875,
+    "ginocchio_dx": 156.50129891336763,
+    "gomito_sx": 92.591866705235,
+    "gomito_dx": 59.30273354398489,
+    "anca_sx": 145.2218068397418,
+    "anca_dx": 170.87869705690315,
+    "gomito_busto_sx": 71.80804179323475,
+    "gomito_busto_dx": 98.13010235415598,
+    "inclinazione_busto": 3.004019978695066
+   },
+   "skate_point": [
+    179.34039688110352,
+    413.34244537353516
+   ]
+  },
+  {
+   "frame_number": 79,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 146.44312146598972,
+    "ginocchio_dx": 157.86819807769788,
+    "gomito_sx": 100.23104203403832,
+    "gomito_dx": 55.04375216315072,
+    "anca_sx": 154.4782103545284,
+    "anca_dx": 171.47386693177324,
+    "gomito_busto_sx": 79.51022837838897,
+    "gomito_busto_dx": 102.65940694934645,
+    "inclinazione_busto": 4.474896373537987
+   },
+   "skate_point": [
+    180.8177884419759,
+    412.4071705341339
+   ]
+  },
+  {
+   "frame_number": 80,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 160.54691530956455,
+    "ginocchio_dx": 154.89213960157065,
+    "gomito_sx": 123.48772754825552,
+    "gomito_dx": 39.36931806965535,
+    "anca_sx": 168.37379563039175,
+    "anca_dx": 170.0466443268914,
+    "gomito_busto_sx": 79.55462528994067,
+    "gomito_busto_dx": 93.42121917593141,
+    "inclinazione_busto": 4.998572271032171
+   },
+   "skate_point": [
+    182.0569130976995,
+    411.4716351528962
+   ]
+  },
+  {
+   "frame_number": 81,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 179.56489212515245,
+    "ginocchio_dx": 159.7098271269156,
+    "gomito_sx": 125.89774379764684,
+    "gomito_dx": 35.05018725564628,
+    "anca_sx": 176.04543917980547,
+    "anca_dx": 172.91323821339418,
+    "gomito_busto_sx": 81.04062601449176,
+    "gomito_busto_dx": 85.0900692376292,
+    "inclinazione_busto": 6.267481223734881
+   },
+   "skate_point": [
+    182.31670096185474,
+    410.5422977606455
+   ]
+  },
+  {
+   "frame_number": 82,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 164.8696481008483,
+    "ginocchio_dx": 170.41074414919856,
+    "gomito_sx": 133.79173995699625,
+    "gomito_dx": 33.08682515420321,
+    "anca_sx": 167.90737066286786,
+    "anca_dx": 178.1737334856971,
+    "gomito_busto_sx": 81.61370879138227,
+    "gomito_busto_dx": 75.31516953543603,
+    "inclinazione_busto": 7.626717882602193
+   },
+   "skate_point": [
+    183.0044781366984,
+    411.25887147585547
+   ]
+  },
+  {
+   "frame_number": 83,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 154.11460253634294,
+    "ginocchio_dx": 174.82736907292042,
+    "gomito_sx": 132.21214927904785,
+    "gomito_dx": 24.085591852762914,
+    "anca_sx": 151.63905128501958,
+    "anca_dx": 170.474446001297,
+    "gomito_busto_sx": 82.8592105823686,
+    "gomito_busto_dx": 57.87299402136817,
+    "inclinazione_busto": 10.33450324832474
+   },
+   "skate_point": [
+    184.3877758185069,
+    414.142785012722
+   ]
+  },
+  {
+   "frame_number": 84,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 145.05160941470314,
+    "ginocchio_dx": 165.525837954727,
+    "gomito_sx": 141.4902456601251,
+    "gomito_dx": 17.96913989546896,
+    "anca_sx": 143.13330546652267,
+    "anca_dx": 164.8983694352529,
+    "gomito_busto_sx": 86.3674221385089,
+    "gomito_busto_dx": 57.803898180862724,
+    "inclinazione_busto": 11.212102241603958
+   },
+   "skate_point": [
+    185.0384601354599,
+    414.2544152736664
+   ]
+  },
+  {
+   "frame_number": 85,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 137.81309475576973,
+    "ginocchio_dx": 156.0749197030125,
+    "gomito_sx": 143.3641992872859,
+    "gomito_dx": 2.6897703411097362,
+    "anca_sx": 132.6574252974804,
+    "anca_dx": 158.12598533689982,
+    "gomito_busto_sx": 87.73733704802574,
+    "gomito_busto_dx": 46.161845026309344,
+    "inclinazione_busto": 13.212746515411222
+   },
+   "skate_point": [
+    186.18179277578992,
+    415.77352899312973
+   ]
+  },
+  {
+   "frame_number": 86,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 131.42698550982234,
+    "ginocchio_dx": 147.83795459852823,
+    "gomito_sx": 147.20088253781935,
+    "gomito_dx": 7.113959656736212,
+    "anca_sx": 124.8118069526971,
+    "anca_dx": 154.36255579560142,
+    "gomito_busto_sx": 88.62259612373708,
+    "gomito_busto_dx": 35.6227605039134,
+    "inclinazione_busto": 13.377700290362876
+   },
+   "skate_point": [
+    186.90132212638855,
+    417.43045377731323
+   ]
+  },
+  {
+   "frame_number": 87,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 130.46159925148,
+    "ginocchio_dx": 143.3809396257916,
+    "gomito_sx": 149.06751845363746,
+    "gomito_dx": 23.541337544120875,
+    "anca_sx": 119.89947116851303,
+    "anca_dx": 154.71009457041,
+    "gomito_busto_sx": 89.43383625552038,
+    "gomito_busto_dx": 20.83444683073864,
+    "inclinazione_busto": 13.14486761755073
+   },
+   "skate_point": [
+    187.11661553382874,
+    420.24624168872833
+   ]
+  },
+  {
+   "frame_number": 88,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 127.82275319751123,
+    "ginocchio_dx": 141.17884872909048,
+    "gomito_sx": 151.37355003486422,
+    "gomito_dx": 27.82200451939077,
+    "anca_sx": 114.29096114129459,
+    "anca_dx": 152.65249079952326,
+    "gomito_busto_sx": 89.20760429218504,
+    "gomito_busto_dx": 11.303780504396476,
+    "inclinazione_busto": 14.15478665251751
+   },
+   "skate_point": [
+    188.0847315788269,
+    420.4184185266495
+   ]
+  },
+  {
+   "frame_number": 89,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 130.1204577294992,
+    "ginocchio_dx": 139.89044552219946,
+    "gomito_sx": 155.82336297429902,
+    "gomito_dx": 33.882306918790725,
+    "anca_sx": 113.15158477969003,
+    "anca_dx": 151.23819414721984,
+    "gomito_busto_sx": 90.22704772597338,
+    "gomito_busto_dx": 6.122919342376858,
+    "inclinazione_busto": 14.3978522517387
+   },
+   "skate_point": [
+    188.82159627808466,
+    422.6649901866913
+   ]
+  },
+  {
+   "frame_number": 90,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 133.57285778583014,
+    "ginocchio_dx": 143.6894119978867,
+    "gomito_sx": 147.1604025891417,
+    "gomito_dx": 36.96286426207866,
+    "anca_sx": 115.57566352901023,
+    "anca_dx": 150.37967528413478,
+    "gomito_busto_sx": 77.42424678484757,
+    "gomito_busto_dx": 4.525999733516938,
+    "inclinazione_busto": 13.750786085270777
+   },
+   "skate_point": [
+    190.05928846200305,
+    424.86196210980415
+   ]
+  },
+  {
+   "frame_number": 91,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 156.76578203209792,
+    "ginocchio_dx": 133.8108133706442,
+    "gomito_sx": 63.626652741244214,
+    "gomito_dx": 38.74606799151442,
+    "anca_sx": 160.2636291649482,
+    "anca_dx": 112.97731963801732,
+    "gomito_busto_sx": 4.231114870837467,
+    "gomito_busto_dx": 1.6142033927518598,
+    "inclinazione_busto": 12.271960259448276
+   },
+   "skate_point": [
+    192.39682620101505,
+    425.84424701333046
+   ]
+  },
+  {
+   "frame_number": 92,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 157.96782732610095,
+    "ginocchio_dx": 139.94381713483426,
+    "gomito_sx": 15.035559953626816,
+    "gomito_dx": 41.64015843851609,
+    "anca_sx": 160.16893114060045,
+    "anca_dx": 111.51511190696641,
+    "gomito_busto_sx": 3.7468290559813924,
+    "gomito_busto_dx": 4.340895810940393,
+    "inclinazione_busto": 13.060186943137532
+   },
+   "skate_point": [
+    193.8344884448581,
+    427.89364594221115
+   ]
+  },
+  {
+   "frame_number": 93,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 147.18238927561904,
+    "ginocchio_dx": 156.2732580554072,
+    "gomito_sx": 138.17983184322804,
+    "gomito_dx": 56.10383476283954,
+    "anca_sx": 107.73357668288656,
+    "anca_dx": 156.91832650848906,
+    "gomito_busto_sx": 73.13888042385234,
+    "gomito_busto_dx": 13.099843714700278,
+    "inclinazione_busto": 14.998053777611512
+   },
+   "skate_point": [
+    195.96221775478784,
+    431.71271044015884
+   ]
+  },
+  {
+   "frame_number": 94,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 149.9717047779104,
+    "ginocchio_dx": 164.38691817431396,
+    "gomito_sx": 75.1099158127422,
+    "gomito_dx": 54.70698111910309,
+    "anca_sx": 105.74340609957859,
+    "anca_dx": 162.8079988905832,
+    "gomito_busto_sx": 22.121017123248393,
+    "gomito_busto_dx": 16.70461963162716,
+    "inclinazione_busto": 14.364583137743967
+   },
+   "skate_point": [
+    197.08336122830707,
+    434.81483167409897
+   ]
+  },
+  {
+   "frame_number": 95,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 153.90863902355395,
+    "ginocchio_dx": 166.1571324056885,
+    "gomito_sx": 93.60038307865058,
+    "gomito_dx": 101.44369875997731,
+    "anca_sx": 103.95516297366571,
+    "anca_dx": 161.50857361611304,
+    "gomito_busto_sx": 43.46329556935351,
+    "gomito_busto_dx": 54.138448137849906,
+    "inclinazione_busto": 15.802514558304528
+   },
+   "skate_point": [
+    197.55360825856528,
+    435.20655671755475
+   ]
+  },
+  {
+   "frame_number": 96,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 156.36672733520913,
+    "ginocchio_dx": 168.21583659798867,
+    "gomito_sx": 117.82716384002936,
+    "gomito_dx": 68.28845207659337,
+    "anca_sx": 102.64795165592149,
+    "anca_dx": 163.4928987665106,
+    "gomito_busto_sx": 71.4062275242432,
+    "gomito_busto_dx": 39.90788487550073,
+    "inclinazione_busto": 16.733594217595897
+   },
+   "skate_point": [
+    196.20222568511963,
+    434.48354085286456
+   ]
+  },
+  {
+   "frame_number": 97,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 164.47561175190756,
+    "ginocchio_dx": 168.85479832303358,
+    "gomito_sx": 107.17259932000069,
+    "gomito_dx": 70.54166910944956,
+    "anca_sx": 109.8187947954892,
+    "anca_dx": 166.05576942282744,
+    "gomito_busto_sx": 53.71473078004782,
+    "gomito_busto_dx": 53.1064982352068,
+    "inclinazione_busto": 14.540184519571797
+   },
+   "skate_point": [
+    196.12653146849738,
+    435.52459402879083
+   ]
+  },
+  {
+   "frame_number": 98,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 169.00936232280094,
+    "ginocchio_dx": 167.66091272167367,
+    "gomito_sx": 138.0063845487792,
+    "gomito_dx": 76.99168055425955,
+    "anca_sx": 116.84184662712786,
+    "anca_dx": 166.56266000204934,
+    "gomito_busto_sx": 71.9571596155854,
+    "gomito_busto_dx": 64.33540331965379,
+    "inclinazione_busto": 13.489470077988123
+   },
+   "skate_point": [
+    194.84622065226236,
+    436.99816385904944
+   ]
+  },
+  {
+   "frame_number": 99,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 169.23660893661204,
+    "ginocchio_dx": 166.8204826368191,
+    "gomito_sx": 113.2250770682467,
+    "gomito_dx": 85.71846116201915,
+    "anca_sx": 120.7663444479467,
+    "anca_dx": 166.98198176733368,
+    "gomito_busto_sx": 58.42995984964251,
+    "gomito_busto_dx": 68.89705177752462,
+    "inclinazione_busto": 12.219312354388837
+   },
+   "skate_point": [
+    195.04082822799683,
+    439.04057975610095
+   ]
+  },
+  {
+   "frame_number": 100,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 169.88616716510995,
+    "ginocchio_dx": 168.4013099472538,
+    "gomito_sx": 102.10128056320862,
+    "gomito_dx": 88.6752784019107,
+    "anca_sx": 127.67581451134183,
+    "anca_dx": 170.70440483614377,
+    "gomito_busto_sx": 47.094796787203315,
+    "gomito_busto_dx": 70.05018373099713,
+    "inclinazione_busto": 9.617105567228664
+   },
+   "skate_point": [
+    194.54226239522296,
+    440.7280508677165
+   ]
+  },
+  {
+   "frame_number": 101,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 162.7828149708782,
+    "ginocchio_dx": 170.53499745398588,
+    "gomito_sx": 112.0419473143278,
+    "gomito_dx": 96.81668838787725,
+    "anca_sx": 129.88545698866415,
+    "anca_dx": 173.34576218099215,
+    "gomito_busto_sx": 50.586599487907144,
+    "gomito_busto_dx": 71.95469758807371,
+    "inclinazione_busto": 7.7003359293927325
+   },
+   "skate_point": [
+    193.72422477934097,
+    443.1879634459813
+   ]
+  },
+  {
+   "frame_number": 102,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 171.83684781375064,
+    "ginocchio_dx": 158.81864967691436,
+    "gomito_sx": 42.278310846197925,
+    "gomito_dx": 97.82337648192728,
+    "anca_sx": 150.28248014973718,
+    "anca_dx": 176.46632381228687,
+    "gomito_busto_sx": 24.1760532923066,
+    "gomito_busto_dx": 72.63880501998077,
+    "inclinazione_busto": 5.843260711662032
+   },
+   "skate_point": [
+    194.24526829189722,
+    435.6063664356867
+   ]
+  },
+  {
+   "frame_number": 103,
+   "tracking_state": "tracked",
+   "interpolated": true,
+   "angles": {
+    "ginocchio_sx": 169.7517962333028,
+    "ginocchio_dx": 173.36352129926897,
+    "gomito_sx": 13.78124884957588,
+    "gomito_dx": 110.20120101390815,
+    "anca_sx": 162.78555726025127,
+    "anca_dx": 173.54403570292,
+    "gomito_busto_sx": 60.98575284986969,
+    "gomito_busto_dx": 68.90004555805548,
+    "inclinazione_busto": 2.238436019969396
+   },
+   "skate_point": [
+    193.26227823230954,
+    439.6468069752057
+   ]
+  },
+  {
+   "frame_number": 104,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 170.5787524688624,
+    "ginocchio_dx": 173.81302551103155,
+    "gomito_sx": 8.411976395869333,
+    "gomito_dx": 124.3006555417135,
+    "anca_sx": 173.96740948733324,
+    "anca_dx": 164.61842358656068,
+    "gomito_busto_sx": 73.92478145101036,
+    "gomito_busto_dx": 64.59710415805232,
+    "inclinazione_busto": 1.6424396643050803
+   },
+   "skate_point": [
+    192.2792881727219,
+    443.68724751472473
+   ]
+  },
+  {
+   "frame_number": 105,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 176.6039391272733,
+    "ginocchio_dx": 167.9129299592715,
+    "gomito_sx": 10.535742639439635,
+    "gomito_dx": 141.08339144784787,
+    "anca_sx": 175.7457463100291,
+    "anca_dx": 160.28486327592225,
+    "gomito_busto_sx": 72.05710253027225,
+    "gomito_busto_dx": 58.17920980828247,
+    "inclinazione_busto": 3.990913320684824
+   },
+   "skate_point": [
+    189.65022884474863,
+    449.323392868042
+   ]
+  },
+  {
+   "frame_number": 106,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 123.87080961000942,
+    "ginocchio_dx": 161.51750059494947,
+    "gomito_sx": 175.56243697161378,
+    "gomito_dx": 157.0450399471703,
+    "anca_sx": 120.17351883671854,
+    "anca_dx": 154.3648685115885,
+    "gomito_busto_sx": 80.68093900057404,
+    "gomito_busto_dx": 52.65907366911547,
+    "inclinazione_busto": 7.966333947527441
+   },
+   "skate_point": [
+    189.48668566015033,
+    448.4380465249221
+   ]
+  },
+  {
+   "frame_number": 107,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 121.07717257740094,
+    "ginocchio_dx": 154.91321012089148,
+    "gomito_sx": 173.6081091477,
+    "gomito_dx": 167.58829816541294,
+    "anca_sx": 109.61629336977137,
+    "anca_dx": 150.92322635595863,
+    "gomito_busto_sx": 78.49674126679975,
+    "gomito_busto_dx": 52.41923476914165,
+    "inclinazione_busto": 10.91705387294994
+   },
+   "skate_point": [
+    190.27330758836536,
+    451.0283321738243
+   ]
+  },
+  {
+   "frame_number": 108,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 121.1041853969668,
+    "ginocchio_dx": 148.3645716087921,
+    "gomito_sx": 172.79732030141258,
+    "gomito_dx": 179.713344338235,
+    "anca_sx": 103.24796127535436,
+    "anca_dx": 144.19841673139197,
+    "gomito_busto_sx": 76.87047473336881,
+    "gomito_busto_dx": 48.500299690463386,
+    "inclinazione_busto": 14.444036480393502
+   },
+   "skate_point": [
+    190.50316921869913,
+    453.91822556654614
+   ]
+  },
+  {
+   "frame_number": 109,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 122.68816964368578,
+    "ginocchio_dx": 143.0957655027707,
+    "gomito_sx": 170.8070916974762,
+    "gomito_dx": 168.96284346752876,
+    "anca_sx": 100.36370487301244,
+    "anca_dx": 139.8988805301543,
+    "gomito_busto_sx": 74.29574334268497,
+    "gomito_busto_dx": 43.242903418967906,
+    "inclinazione_busto": 16.731487212870874
+   },
+   "skate_point": [
+    191.13515090942383,
+    456.0794677734375
+   ]
+  },
+  {
+   "frame_number": 110,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 124.05041358936691,
+    "ginocchio_dx": 137.7597659918959,
+    "gomito_sx": 170.81116392264119,
+    "gomito_dx": 150.69445526684677,
+    "anca_sx": 98.5221973761981,
+    "anca_dx": 134.95426751547288,
+    "gomito_busto_sx": 70.16787014978156,
+    "gomito_busto_dx": 37.70399331794507,
+    "inclinazione_busto": 19.15886419228714
+   },
+   "skate_point": [
+    192.5939877827962,
+    457.5574349164963
+   ]
+  },
+  {
+   "frame_number": 111,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 123.7516635136853,
+    "ginocchio_dx": 131.43540760391244,
+    "gomito_sx": 165.75428831554385,
+    "gomito_dx": 126.00561083410135,
+    "anca_sx": 93.61980497457,
+    "anca_dx": 129.2427114190575,
+    "gomito_busto_sx": 67.15109825962082,
+    "gomito_busto_dx": 30.69888314827142,
+    "inclinazione_busto": 22.857295423294527
+   },
+   "skate_point": [
+    194.29195806715222,
+    458.22660748163855
+   ]
+  },
+  {
+   "frame_number": 112,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 125.75498595207459,
+    "ginocchio_dx": 124.58003335977327,
+    "gomito_sx": 159.9757241099084,
+    "gomito_dx": 117.85214828176348,
+    "anca_sx": 94.29277806690003,
+    "anca_dx": 123.40821270694101,
+    "gomito_busto_sx": 59.24149156103357,
+    "gomito_busto_dx": 24.93151680981562,
+    "inclinazione_busto": 25.429225406100766
+   },
+   "skate_point": [
+    196.69420952267117,
+    457.2594840526581
+   ]
+  },
+  {
+   "frame_number": 113,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 127.75032063914148,
+    "ginocchio_dx": 119.78409452182443,
+    "gomito_sx": 155.7565782740912,
+    "gomito_dx": 84.80557109226525,
+    "anca_sx": 95.87052200058677,
+    "anca_dx": 121.5609760897732,
+    "gomito_busto_sx": 50.326262464992105,
+    "gomito_busto_dx": 20.042316744893725,
+    "inclinazione_busto": 26.85081329395455
+   },
+   "skate_point": [
+    199.43867047627765,
+    456.89694341023755
+   ]
+  },
+  {
+   "frame_number": 114,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 123.98852351033182,
+    "ginocchio_dx": 118.47547957662756,
+    "gomito_sx": 145.00318427677294,
+    "gomito_dx": 89.81336697689467,
+    "anca_sx": 88.62247560511898,
+    "anca_dx": 121.20179064172636,
+    "gomito_busto_sx": 41.31598303134888,
+    "gomito_busto_dx": 2.6728011403828837,
+    "inclinazione_busto": 31.095230322308847
+   },
+   "skate_point": [
+    202.5496342976888,
+    456.0427977840106
+   ]
+  },
+  {
+   "frame_number": 115,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 126.39044756574013,
+    "ginocchio_dx": 114.02845389452862,
+    "gomito_sx": 126.84910635243541,
+    "gomito_dx": 117.25320487827028,
+    "anca_sx": 92.4685544924362,
+    "anca_dx": 120.1927246652072,
+    "gomito_busto_sx": 24.1525061117025,
+    "gomito_busto_dx": 17.54049631485361,
+    "inclinazione_busto": 31.068309393301437
+   },
+   "skate_point": [
+    205.56629162364536,
+    454.58247232437134
+   ]
+  },
+  {
+   "frame_number": 116,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 125.26984331932424,
+    "ginocchio_dx": 125.10764112469361,
+    "gomito_sx": 124.82448796075786,
+    "gomito_dx": 135.7194363565393,
+    "anca_sx": 93.07505388399586,
+    "anca_dx": 141.89177090866087,
+    "gomito_busto_sx": 13.052520764463846,
+    "gomito_busto_dx": 5.595638107293072,
+    "inclinazione_busto": 27.41276966367329
+   },
+   "skate_point": [
+    208.87020762761435,
+    454.72919587294257
+   ]
+  },
+  {
+   "frame_number": 117,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 124.90249704256551,
+    "ginocchio_dx": 126.5854623208439,
+    "gomito_sx": 88.24026131795603,
+    "gomito_dx": 113.01491009983636,
+    "anca_sx": 95.04348219032374,
+    "anca_dx": 144.6429517512497,
+    "gomito_busto_sx": 9.160384135907522,
+    "gomito_busto_dx": 5.553878002615684,
+    "inclinazione_busto": 26.069301586533925
+   },
+   "skate_point": [
+    211.80972451633878,
+    454.38146587212884
+   ]
+  },
+  {
+   "frame_number": 118,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 127.77568430595468,
+    "ginocchio_dx": 126.7589636889511,
+    "gomito_sx": 96.30785778799192,
+    "gomito_dx": 88.86236099620686,
+    "anca_sx": 101.47466711013578,
+    "anca_dx": 134.52046136885062,
+    "gomito_busto_sx": 29.318638080336267,
+    "gomito_busto_dx": 25.965435758105702,
+    "inclinazione_busto": 29.298026020630072
+   },
+   "skate_point": [
+    214.50676107406616,
+    452.7547254562378
+   ]
+  },
+  {
+   "frame_number": 119,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 127.09031701418651,
+    "ginocchio_dx": 124.8888953911195,
+    "gomito_sx": 82.44093181650987,
+    "gomito_dx": 86.35080696491815,
+    "anca_sx": 105.56903410271968,
+    "anca_dx": 131.31325095162825,
+    "gomito_busto_sx": 42.965932714322044,
+    "gomito_busto_dx": 47.88574329867824,
+    "inclinazione_busto": 30.16381994223584
+   },
+   "skate_point": [
+    218.1995137135188,
+    449.7027462422848
+   ]
+  },
+  {
+   "frame_number": 120,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 132.54771861145414,
+    "ginocchio_dx": 129.3976854487833,
+    "gomito_sx": 178.64784634730452,
+    "gomito_dx": 101.53597548046774,
+    "anca_sx": 112.80999539799859,
+    "anca_dx": 134.49877199508816,
+    "gomito_busto_sx": 58.452393638288,
+    "gomito_busto_dx": 64.21787970394142,
+    "inclinazione_busto": 30.209540044811025
+   },
+   "skate_point": [
+    221.30849372016058,
+    448.28597018122673
+   ]
+  },
+  {
+   "frame_number": 121,
+   "tracking_state": "tracked",
+   "interpolated": true,
+   "angles": {
+    "ginocchio_sx": 136.2821768733567,
+    "ginocchio_dx": 130.81529933237246,
+    "gomito_sx": 179.7136499704882,
+    "gomito_dx": 78.03173838713357,
+    "anca_sx": 120.17802538969563,
+    "anca_dx": 137.63131048292502,
+    "gomito_busto_sx": 68.04695079396399,
+    "gomito_busto_dx": 73.0905126206966,
+    "inclinazione_busto": 28.149380765638714
+   },
+   "skate_point": [
+    224.2452488740285,
+    446.8854842334986
+   ]
+  },
+  {
+   "frame_number": 122,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 141.1554315093774,
+    "ginocchio_dx": 132.18923376872868,
+    "gomito_sx": 144.65762909935876,
+    "gomito_dx": 56.98573798903598,
+    "anca_sx": 128.60839937429225,
+    "anca_dx": 140.591447973977,
+    "gomito_busto_sx": 74.15527606252539,
+    "gomito_busto_dx": 81.46845304113863,
+    "inclinazione_busto": 26.21137915674777
+   },
+   "skate_point": [
+    227.18200402789645,
+    445.4849982857704
+   ]
+  },
+  {
+   "frame_number": 123,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 153.84773608288424,
+    "ginocchio_dx": 143.18500860887258,
+    "gomito_sx": 174.09385874373078,
+    "gomito_dx": 36.347457719836626,
+    "anca_sx": 146.0844024279876,
+    "anca_dx": 149.74340554803712,
+    "gomito_busto_sx": 74.88428716191152,
+    "gomito_busto_dx": 76.83676619027118,
+    "inclinazione_busto": 23.472932340680163
+   },
+   "skate_point": [
+    228.77195252312552,
+    442.06955349445343
+   ]
+  },
+  {
+   "frame_number": 124,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 178.45101646791986,
+    "ginocchio_dx": 156.68327445686165,
+    "gomito_sx": 173.41805519227603,
+    "gomito_dx": 24.26532198209133,
+    "anca_sx": 167.0654629367422,
+    "anca_dx": 158.54155231773473,
+    "gomito_busto_sx": 75.96375684728908,
+    "gomito_busto_dx": 74.08641061393722,
+    "inclinazione_busto": 20.938682251088444
+   },
+   "skate_point": [
+    229.7188907199436,
+    438.8264675438404
+   ]
+  },
+  {
+   "frame_number": 125,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 154.0293739637191,
+    "ginocchio_dx": 174.20411339469752,
+    "gomito_sx": 179.27015696661522,
+    "gomito_dx": 16.313852828486137,
+    "anca_sx": 164.38032956183574,
+    "anca_dx": 171.65610810538197,
+    "gomito_busto_sx": 68.45842339258392,
+    "gomito_busto_dx": 42.936182082330745,
+    "inclinazione_busto": 15.636050999660444
+   },
+   "skate_point": [
+    229.70233949025473,
+    436.4679834842682
+   ]
+  },
+  {
+   "frame_number": 126,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 128.73479450794562,
+    "ginocchio_dx": 169.3242407921128,
+    "gomito_sx": 179.7395664321849,
+    "gomito_dx": 57.06581250785867,
+    "anca_sx": 138.46355082768196,
+    "anca_dx": 176.18654190589032,
+    "gomito_busto_sx": 64.08609280458047,
+    "gomito_busto_dx": 6.114077872558663,
+    "inclinazione_busto": 11.795204152360553
+   },
+   "skate_point": [
+    231.25138088067374,
+    434.46480317910516
+   ]
+  },
+  {
+   "frame_number": 127,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 114.09787950695028,
+    "ginocchio_dx": 160.79701710806677,
+    "gomito_sx": 136.8881881565356,
+    "gomito_dx": 88.80339730396597,
+    "anca_sx": 124.77469578568163,
+    "anca_dx": 165.04572506903273,
+    "gomito_busto_sx": 67.05446227422628,
+    "gomito_busto_dx": 26.485141349550982,
+    "inclinazione_busto": 7.794329391378395
+   },
+   "skate_point": [
+    232.16510126325818,
+    433.52633917331696
+   ]
+  },
+  {
+   "frame_number": 128,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 106.37044083207105,
+    "ginocchio_dx": 158.81973072394368,
+    "gomito_sx": 146.17170408233778,
+    "gomito_dx": 104.03624346792645,
+    "anca_sx": 125.70626718146224,
+    "anca_dx": 158.5724872413966,
+    "gomito_busto_sx": 31.633196516538693,
+    "gomito_busto_dx": 43.681825419725165,
+    "inclinazione_busto": 7.5276151124202935
+   },
+   "skate_point": [
+    231.95502984523773,
+    432.26472866535187
+   ]
+  },
+  {
+   "frame_number": 129,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 104.42154434405295,
+    "ginocchio_dx": 153.69583089325832,
+    "gomito_sx": 69.84519739560983,
+    "gomito_dx": 107.36321165964704,
+    "anca_sx": 124.0446505698011,
+    "anca_dx": 150.92854992601625,
+    "gomito_busto_sx": 3.791427887793036,
+    "gomito_busto_dx": 59.18068025399635,
+    "inclinazione_busto": 4.918380495929803
+   },
+   "skate_point": [
+    232.1150579187605,
+    429.88075902064645
+   ]
+  },
+  {
+   "frame_number": 130,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 111.29535839505587,
+    "ginocchio_dx": 154.32540050734391,
+    "gomito_sx": 70.45697000220375,
+    "gomito_dx": 61.143577381426084,
+    "anca_sx": 130.28179794991487,
+    "anca_dx": 150.4169526980873,
+    "gomito_busto_sx": 6.068432399017028,
+    "gomito_busto_dx": 55.36733604729068,
+    "inclinazione_busto": 5.580153089644616
+   },
+   "skate_point": [
+    232.87568593025208,
+    427.92152482271194
+   ]
+  },
+  {
+   "frame_number": 131,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 124.1176400328133,
+    "ginocchio_dx": 154.76567883806666,
+    "gomito_sx": 97.12501634890134,
+    "gomito_dx": 53.7555014278377,
+    "anca_sx": 137.5675973291879,
+    "anca_dx": 152.42299010138598,
+    "gomito_busto_sx": 38.24748654569367,
+    "gomito_busto_dx": 58.341952986123225,
+    "inclinazione_busto": 6.000532757391667
+   },
+   "skate_point": [
+    232.94857565561932,
+    426.62699262301123
+   ]
+  },
+  {
+   "frame_number": 132,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 149.6751844422302,
+    "ginocchio_dx": 146.73618874676643,
+    "gomito_sx": 111.21495781377084,
+    "gomito_dx": 21.214115686994084,
+    "anca_sx": 142.5383360028895,
+    "anca_dx": 148.14500365969016,
+    "gomito_busto_sx": 21.806724165037302,
+    "gomito_busto_dx": 42.85742671189141,
+    "inclinazione_busto": 4.05101091775668
+   },
+   "skate_point": [
+    234.46538174152374,
+    424.1628170013428
+   ]
+  },
+  {
+   "frame_number": 133,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 165.20555843126706,
+    "ginocchio_dx": 162.0966140048409,
+    "gomito_sx": 114.67174304746624,
+    "gomito_dx": 47.395097874215196,
+    "anca_sx": 152.9730447333331,
+    "anca_dx": 164.12930436628295,
+    "gomito_busto_sx": 18.447147497377326,
+    "gomito_busto_dx": 33.55773108271274,
+    "inclinazione_busto": 7.147121358936252
+   },
+   "skate_point": [
+    235.91694736480713,
+    422.7137956519922
+   ]
+  },
+  {
+   "frame_number": 134,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 160.50801494884448,
+    "ginocchio_dx": 157.21260401035755,
+    "gomito_sx": 18.75378963637561,
+    "gomito_dx": 56.31666009443352,
+    "anca_sx": 170.71632728782606,
+    "anca_dx": 179.91436681501256,
+    "gomito_busto_sx": 54.24763871465537,
+    "gomito_busto_dx": 31.04421577219027,
+    "inclinazione_busto": 12.152456734760625
+   },
+   "skate_point": [
+    237.70169178644818,
+    425.5949651002884
+   ]
+  },
+  {
+   "frame_number": 135,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 141.57705704648035,
+    "ginocchio_dx": 172.37530977910174,
+    "gomito_sx": 41.45882826640931,
+    "gomito_dx": 38.87148364902685,
+    "anca_sx": 161.32782185154144,
+    "anca_dx": 174.55629853320508,
+    "gomito_busto_sx": 23.180513932037407,
+    "gomito_busto_dx": 19.272415566412832,
+    "inclinazione_busto": 16.0399426117948
+   },
+   "skate_point": [
+    238.22699242168002,
+    418.02297431230545
+   ]
+  },
+  {
+   "frame_number": 136,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 121.98095903298805,
+    "ginocchio_dx": 167.63475545822743,
+    "gomito_sx": 40.8205170155612,
+    "gomito_dx": 65.61757806692154,
+    "anca_sx": 141.78255916439232,
+    "anca_dx": 171.01087366916317,
+    "gomito_busto_sx": 29.10713313622541,
+    "gomito_busto_dx": 16.056009779415618,
+    "inclinazione_busto": 18.64754892963818
+   },
+   "skate_point": [
+    236.62091000874838,
+    419.3153896331787
+   ]
+  },
+  {
+   "frame_number": 137,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 113.47404886978349,
+    "ginocchio_dx": 155.98683243659207,
+    "gomito_sx": 34.66344585350074,
+    "gomito_dx": 86.87667637296339,
+    "anca_sx": 134.4224824757527,
+    "anca_dx": 161.44254969709732,
+    "gomito_busto_sx": 28.78195458906334,
+    "gomito_busto_dx": 5.17816042801234,
+    "inclinazione_busto": 20.76697250454508
+   },
+   "skate_point": [
+    236.805180033048,
+    419.7445935805639
+   ]
+  },
+  {
+   "frame_number": 138,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 117.42813893450474,
+    "ginocchio_dx": 150.36604289781297,
+    "gomito_sx": 13.68270960138615,
+    "gomito_dx": 90.05727666820432,
+    "anca_sx": 131.7849148879613,
+    "anca_dx": 158.09172506373332,
+    "gomito_busto_sx": 27.41068393279761,
+    "gomito_busto_dx": 6.335274919395461,
+    "inclinazione_busto": 22.325911932961493
+   },
+   "skate_point": [
+    237.26475779215497,
+    421.72054799397785
+   ]
+  },
+  {
+   "frame_number": 139,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 134.26685735706417,
+    "ginocchio_dx": 152.7937896935913,
+    "gomito_sx": 61.927514105408626,
+    "gomito_dx": 83.33676901605497,
+    "anca_sx": 139.49971378240278,
+    "anca_dx": 160.7841833549124,
+    "gomito_busto_sx": 22.868495922587925,
+    "gomito_busto_dx": 2.5062367389309146,
+    "inclinazione_busto": 20.153307635666813
+   },
+   "skate_point": [
+    237.27674108081393,
+    424.51300621032715
+   ]
+  },
+  {
+   "frame_number": 140,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 155.59498219676993,
+    "ginocchio_dx": 163.45766686436383,
+    "gomito_sx": 70.4460439077945,
+    "gomito_dx": 36.253838336323184,
+    "anca_sx": 149.9934419751212,
+    "anca_dx": 169.19876823505794,
+    "gomito_busto_sx": 15.750063435307606,
+    "gomito_busto_dx": 16.150551659760275,
+    "inclinazione_busto": 18.66007880930068
+   },
+   "skate_point": [
+    236.5988697608312,
+    428.52643632888794
+   ]
+  },
+  {
+   "frame_number": 141,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 170.51070978635036,
+    "ginocchio_dx": 165.21961447305603,
+    "gomito_sx": 63.52660802482249,
+    "gomito_dx": 51.43678131537287,
+    "anca_sx": 158.01189164026798,
+    "anca_dx": 172.06366011148967,
+    "gomito_busto_sx": 2.3996174904234855,
+    "gomito_busto_dx": 29.650816227830315,
+    "inclinazione_busto": 17.354024636261293
+   },
+   "skate_point": [
+    235.85337038834888,
+    430.47438744703925
+   ]
+  },
+  {
+   "frame_number": 142,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 165.23018824985402,
+    "ginocchio_dx": 170.9674198329451,
+    "gomito_sx": 59.30481312828051,
+    "gomito_dx": 29.52323488768765,
+    "anca_sx": 176.7035340804239,
+    "anca_dx": 173.65767738221723,
+    "gomito_busto_sx": 11.506289469467887,
+    "gomito_busto_dx": 32.62798867056487,
+    "inclinazione_busto": 15.438171359291221
+   },
+   "skate_point": [
+    234.73113703727722,
+    430.8020865817865
+   ]
+  },
+  {
+   "frame_number": 143,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 142.18240013771108,
+    "ginocchio_dx": 179.78253945795228,
+    "gomito_sx": 62.1895842321886,
+    "gomito_dx": 43.79764981339072,
+    "anca_sx": 165.22714785553092,
+    "anca_dx": 178.64581649691405,
+    "gomito_busto_sx": 17.987335026815195,
+    "gomito_busto_dx": 39.6870506381642,
+    "inclinazione_busto": 12.76321373784675
+   },
+   "skate_point": [
+    234.42995092603897,
+    432.6701413194338
+   ]
+  },
+  {
+   "frame_number": 144,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 129.84697791409013,
+    "ginocchio_dx": 170.16352830974284,
+    "gomito_sx": 66.09617230450381,
+    "gomito_dx": 50.16508912422845,
+    "anca_sx": 151.70069120461594,
+    "anca_dx": 174.50882122867748,
+    "gomito_busto_sx": 24.60639497542969,
+    "gomito_busto_dx": 38.43604400659373,
+    "inclinazione_busto": 9.727578103025015
+   },
+   "skate_point": [
+    234.77171028984918,
+    435.59185206890106
+   ]
+  },
+  {
+   "frame_number": 145,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 119.71434591884592,
+    "ginocchio_dx": 160.56512370062188,
+    "gomito_sx": 122.15660893283537,
+    "gomito_dx": 56.503806784184626,
+    "anca_sx": 138.5601116861688,
+    "anca_dx": 162.51283576252197,
+    "gomito_busto_sx": 23.277253745921023,
+    "gomito_busto_dx": 27.6164446541323,
+    "inclinazione_busto": 4.639922589436483
+   },
+   "skate_point": [
+    236.11948661009473,
+    436.66934021313983
+   ]
+  },
+  {
+   "frame_number": 146,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 121.37804826103257,
+    "ginocchio_dx": 141.40052423977068,
+    "gomito_sx": 17.247348573502475,
+    "gomito_dx": 69.57972050221986,
+    "anca_sx": 131.64158843868833,
+    "anca_dx": 152.67682585509417,
+    "gomito_busto_sx": 13.77675348707002,
+    "gomito_busto_dx": 8.887407372562338,
+    "inclinazione_busto": 1.5118543428267517
+   },
+   "skate_point": [
+    236.5950481096903,
+    438.7268249988556
+   ]
+  },
+  {
+   "frame_number": 147,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 137.44886808810517,
+    "ginocchio_dx": 124.1676466821688,
+    "gomito_sx": 64.14944009340626,
+    "gomito_dx": 62.02835423435687,
+    "anca_sx": 162.23301905949148,
+    "anca_dx": 125.3909667108246,
+    "gomito_busto_sx": 27.527787683425487,
+    "gomito_busto_dx": 6.688606814624404,
+    "inclinazione_busto": 3.4777866879086665
+   },
+   "skate_point": [
+    237.16342576344806,
+    443.51449038585025
+   ]
+  },
+  {
+   "frame_number": 148,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 137.98087271224327,
+    "ginocchio_dx": 110.95419146222726,
+    "gomito_sx": 70.00371294474314,
+    "gomito_dx": 56.91046838479189,
+    "anca_sx": 130.60248947701717,
+    "anca_dx": 121.3070404989238,
+    "gomito_busto_sx": 9.718792202825645,
+    "gomito_busto_dx": 25.529210596402237,
+    "inclinazione_busto": 6.44411384388276
+   },
+   "skate_point": [
+    237.95194566249847,
+    446.4756656885147
+   ]
+  },
+  {
+   "frame_number": 149,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 146.2526897677859,
+    "ginocchio_dx": 110.80850182329027,
+    "gomito_sx": 107.92491084595528,
+    "gomito_dx": 9.809662560736184,
+    "anca_sx": 122.17948398577886,
+    "anca_dx": 116.20319708541608,
+    "gomito_busto_sx": 30.104750882206968,
+    "gomito_busto_dx": 46.46495344742598,
+    "inclinazione_busto": 14.408047330834263
+   },
+   "skate_point": [
+    240.11254688103995,
+    445.61891130606335
+   ]
+  },
+  {
+   "frame_number": 150,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 153.50977138090306,
+    "ginocchio_dx": 109.8963027388799,
+    "gomito_sx": 73.13622535263674,
+    "gomito_dx": 21.976625341299254,
+    "anca_sx": 129.9549300015387,
+    "anca_dx": 114.83118471247332,
+    "gomito_busto_sx": 5.985219306157654,
+    "gomito_busto_dx": 54.35008818309009,
+    "inclinazione_busto": 11.369803197661092
+   },
+   "skate_point": [
+    241.9283831914266,
+    445.8877344330152
+   ]
+  },
+  {
+   "frame_number": 151,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 160.80871534040003,
+    "ginocchio_dx": 115.73517819708502,
+    "gomito_sx": 79.87532809453614,
+    "gomito_dx": 37.086468615191286,
+    "anca_sx": 138.32740488050888,
+    "anca_dx": 120.68906385172113,
+    "gomito_busto_sx": 3.327404157996488,
+    "gomito_busto_dx": 56.18186597773449,
+    "inclinazione_busto": 6.968256567363907
+   },
+   "skate_point": [
+    242.96156602435644,
+    444.3425295352936
+   ]
+  },
+  {
+   "frame_number": 152,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 172.99822598618783,
+    "ginocchio_dx": 122.46311335363467,
+    "gomito_sx": 51.008569472836555,
+    "gomito_dx": 51.52309183389912,
+    "anca_sx": 148.6169013850048,
+    "anca_dx": 126.79093428057818,
+    "gomito_busto_sx": 23.177282241691,
+    "gomito_busto_dx": 60.742923214069556,
+    "inclinazione_busto": 3.393619436826908
+   },
+   "skate_point": [
+    241.95777612262302,
+    439.7070698440075
+   ]
+  },
+  {
+   "frame_number": 153,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 169.38463430331555,
+    "ginocchio_dx": 138.78298775371942,
+    "gomito_sx": 37.46493657319046,
+    "gomito_dx": 53.53736213488468,
+    "anca_sx": 162.44582268538045,
+    "anca_dx": 136.794244188938,
+    "gomito_busto_sx": 31.960166557837763,
+    "gomito_busto_dx": 62.708044670130306,
+    "inclinazione_busto": 0.15611891199733977
+   },
+   "skate_point": [
+    244.12606726752387,
+    439.6646012067795
+   ]
+  },
+  {
+   "frame_number": 154,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 145.79956058762076,
+    "ginocchio_dx": 168.75222731795364,
+    "gomito_sx": 143.43486427439456,
+    "gomito_dx": 51.619380595065,
+    "anca_sx": 175.69777895453308,
+    "anca_dx": 166.1293948176008,
+    "gomito_busto_sx": 40.97812866251914,
+    "gomito_busto_dx": 60.28992314346966,
+    "inclinazione_busto": 6.009006280156277
+   },
+   "skate_point": [
+    244.8941735161675,
+    440.2735517024994
+   ]
+  },
+  {
+   "frame_number": 155,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 114.76461637676753,
+    "ginocchio_dx": 168.7967092830513,
+    "gomito_sx": 138.03772301007064,
+    "gomito_dx": 50.58496520419038,
+    "anca_sx": 138.13181649046516,
+    "anca_dx": 174.2210960157222,
+    "gomito_busto_sx": 49.80127472369938,
+    "gomito_busto_dx": 58.74699623664153,
+    "inclinazione_busto": 11.193596634532309
+   },
+   "skate_point": [
+    245.22503757476807,
+    441.2444784641266
+   ]
+  },
+  {
+   "frame_number": 156,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 90.45554213914522,
+    "ginocchio_dx": 129.4719689366244,
+    "gomito_sx": 138.18502371842808,
+    "gomito_dx": 53.65393488541694,
+    "anca_sx": 104.5353950027736,
+    "anca_dx": 134.3932174032615,
+    "gomito_busto_sx": 61.18403132798584,
+    "gomito_busto_dx": 50.05495148430365,
+    "inclinazione_busto": 19.814766835631723
+   },
+   "skate_point": [
+    244.85123443603516,
+    442.2910876274109
+   ]
+  },
+  {
+   "frame_number": 157,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 79.85311565649039,
+    "ginocchio_dx": 102.09148521200233,
+    "gomito_sx": 148.02682195260925,
+    "gomito_dx": 56.30993529490872,
+    "anca_sx": 85.95411292551138,
+    "anca_dx": 101.47699839788866,
+    "gomito_busto_sx": 71.78806306597046,
+    "gomito_busto_dx": 40.547139475379566,
+    "inclinazione_busto": 27.09555111691682
+   },
+   "skate_point": [
+    243.5850214958191,
+    443.6205793619156
+   ]
+  },
+  {
+   "frame_number": 158,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 78.1950071689813,
+    "ginocchio_dx": 102.5875739923098,
+    "gomito_sx": 155.66782749601276,
+    "gomito_dx": 54.95117330951957,
+    "anca_sx": 79.49987760596827,
+    "anca_dx": 103.93343816267723,
+    "gomito_busto_sx": 77.87437008683479,
+    "gomito_busto_dx": 39.31150562478498,
+    "inclinazione_busto": 29.413239088465886
+   },
+   "skate_point": [
+    242.35503911972046,
+    445.49676179885864
+   ]
+  },
+  {
+   "frame_number": 159,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 78.86541137022783,
+    "ginocchio_dx": 93.33885213594354,
+    "gomito_sx": 163.09068525593204,
+    "gomito_dx": 34.34638055052536,
+    "anca_sx": 75.35138299082196,
+    "anca_dx": 93.3924732737006,
+    "gomito_busto_sx": 82.75553080506292,
+    "gomito_busto_dx": 176.88266333472095,
+    "inclinazione_busto": 31.30995038253449
+   },
+   "skate_point": [
+    240.6543989777565,
+    446.0261877775192
+   ]
+  },
+  {
+   "frame_number": 160,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 79.92839532674748,
+    "ginocchio_dx": 68.56561997099298,
+    "gomito_sx": 168.61286605396535,
+    "gomito_dx": 132.5724551094771,
+    "anca_sx": 68.0894990795737,
+    "anca_dx": 67.94808772754368,
+    "gomito_busto_sx": 86.45050074270665,
+    "gomito_busto_dx": 164.11584276435846,
+    "inclinazione_busto": 34.56715504521145
+   },
+   "skate_point": [
+    238.7851842244466,
+    447.66715781887376
+   ]
+  },
+  {
+   "frame_number": 161,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 79.30885310221323,
+    "ginocchio_dx": 64.10828732872753,
+    "gomito_sx": 172.57182195546693,
+    "gomito_dx": null,
+    "anca_sx": 61.46400827902327,
+    "anca_dx": 61.535858957456064,
+    "gomito_busto_sx": 88.7147350638718,
+    "gomito_busto_dx": 162.40074849566682,
+    "inclinazione_busto": 38.0996726445059
+   },
+   "skate_point": [
+    236.75424906942578,
+    447.7453823685646
+   ]
+  },
+  {
+   "frame_number": 162,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 84.86132512782012,
+    "ginocchio_dx": 61.135858853725274,
+    "gomito_sx": 169.64173710970897,
+    "gomito_dx": 127.68835328258773,
+    "anca_sx": 57.514172067467875,
+    "anca_dx": 56.9654223716151,
+    "gomito_busto_sx": 85.93335466669996,
+    "gomito_busto_dx": 158.1985908990658,
+    "inclinazione_busto": 40.45094740934221
+   },
+   "skate_point": [
+    234.68641816245184,
+    448.66996048887574
+   ]
+  },
+  {
+   "frame_number": 163,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 99.25520549180202,
+    "ginocchio_dx": 58.12823543847201,
+    "gomito_sx": 168.6413217665027,
+    "gomito_dx": 116.74788781527653,
+    "anca_sx": 52.4934186463415,
+    "anca_dx": 51.47381039246544,
+    "gomito_busto_sx": 83.6316844913044,
+    "gomito_busto_dx": 151.8670926798934,
+    "inclinazione_busto": 43.37374280328487
+   },
+   "skate_point": [
+    231.761692126592,
+    449.6339596112569
+   ]
+  },
+  {
+   "frame_number": 164,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 109.87196822057469,
+    "ginocchio_dx": 56.86103132664754,
+    "gomito_sx": 162.25153475640997,
+    "gomito_dx": 162.65887110502737,
+    "anca_sx": 49.130789945186,
+    "anca_dx": 48.369870517589504,
+    "gomito_busto_sx": 75.98049625457408,
+    "gomito_busto_dx": 140.52754015165618,
+    "inclinazione_busto": 45.15654545612047
+   },
+   "skate_point": [
+    229.50795602798462,
+    450.3501491546631
+   ]
+  },
+  {
+   "frame_number": 165,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 121.28336454879717,
+    "ginocchio_dx": 53.63441864885978,
+    "gomito_sx": 165.64916908308132,
+    "gomito_dx": null,
+    "anca_sx": 48.33692827709735,
+    "anca_dx": 45.38562860202667,
+    "gomito_busto_sx": 71.22907088728468,
+    "gomito_busto_dx": null,
+    "inclinazione_busto": 45.93155759871112
+   },
+   "skate_point": [
+    226.64028588930765,
+    450.65927240252495
+   ]
+  },
+  {
+   "frame_number": 166,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 128.04952310014656,
+    "ginocchio_dx": 54.4277021612262,
+    "gomito_sx": 161.45368925800278,
+    "gomito_dx": 145.29188442274068,
+    "anca_sx": 45.84407212217289,
+    "anca_dx": 40.14507366275133,
+    "gomito_busto_sx": 59.132375985602856,
+    "gomito_busto_dx": 57.766746699058224,
+    "inclinazione_busto": 45.70950898827465
+   },
+   "skate_point": [
+    224.3894019126892,
+    450.57839727401733
+   ]
+  },
+  {
+   "frame_number": 167,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 133.66681830022875,
+    "ginocchio_dx": 54.66405346104433,
+    "gomito_sx": 164.212188344726,
+    "gomito_dx": 174.40056488735192,
+    "anca_sx": 43.63885170533592,
+    "anca_dx": 42.76413695287489,
+    "gomito_busto_sx": 53.837667888516734,
+    "gomito_busto_dx": 132.0576129529139,
+    "inclinazione_busto": 46.297739844179354
+   },
+   "skate_point": [
+    223.500731865565,
+    450.65650496880215
+   ]
+  },
+  {
+   "frame_number": 168,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 137.67542665602915,
+    "ginocchio_dx": 40.99711411321391,
+    "gomito_sx": 168.14699583225593,
+    "gomito_dx": 179.39690880561952,
+    "anca_sx": 43.19126067750795,
+    "anca_dx": 35.17964892711303,
+    "gomito_busto_sx": 46.80873932249208,
+    "gomito_busto_dx": 135.7538483330708,
+    "inclinazione_busto": 46.26438747098387
+   },
+   "skate_point": [
+    220.19981066385907,
+    451.4659252166748
+   ]
+  },
+  {
+   "frame_number": 169,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 146.36093528983858,
+    "ginocchio_dx": 36.24063097305742,
+    "gomito_sx": 167.20946855130083,
+    "gomito_dx": 177.36679022582004,
+    "anca_sx": 46.693251171262375,
+    "anca_dx": 33.59285292910342,
+    "gomito_busto_sx": 36.34073751128049,
+    "gomito_busto_dx": 137.82875861864864,
+    "inclinazione_busto": 46.3227588863154
+   },
+   "skate_point": [
+    218.15384378698138,
+    452.2967005968094
+   ]
+  },
+  {
+   "frame_number": 170,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 149.01038797351137,
+    "ginocchio_dx": 37.67921842831483,
+    "gomito_sx": 169.38762777700427,
+    "gomito_dx": 179.3394850155193,
+    "anca_sx": 48.58673020776041,
+    "anca_dx": 33.04202559594804,
+    "gomito_busto_sx": 29.641780872536525,
+    "gomito_busto_dx": 134.70418432444083,
+    "inclinazione_busto": 46.16913932790742
+   },
+   "skate_point": [
+    217.43288671970367,
+    453.93273055553436
+   ]
+  },
+  {
+   "frame_number": 171,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 151.04609897970983,
+    "ginocchio_dx": 31.77038573679418,
+    "gomito_sx": 168.91636924852108,
+    "gomito_dx": 175.17005540644595,
+    "anca_sx": 48.85942843250634,
+    "anca_dx": 30.736042759888694,
+    "gomito_busto_sx": 24.083915440197305,
+    "gomito_busto_dx": 128.27976004624716,
+    "inclinazione_busto": 45.22468817962454
+   },
+   "skate_point": [
+    215.4719934463501,
+    453.52043557167053
+   ]
+  },
+  {
+   "frame_number": 172,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 152.07038197219921,
+    "ginocchio_dx": 27.34523540437273,
+    "gomito_sx": 172.63550305624577,
+    "gomito_dx": 178.9294786525808,
+    "anca_sx": 52.513027030017234,
+    "anca_dx": 30.641372740707798,
+    "gomito_busto_sx": 17.052590996610668,
+    "gomito_busto_dx": 125.55910389375603,
+    "inclinazione_busto": 42.39180011381142
+   },
+   "skate_point": [
+    207.77774635950726,
+    447.4430329799652
+   ]
+  },
+  {
+   "frame_number": 173,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 153.86480892389758,
+    "ginocchio_dx": 26.605062189787134,
+    "gomito_sx": 174.35321356009462,
+    "gomito_dx": 175.3297598091304,
+    "anca_sx": 58.62961041087669,
+    "anca_dx": 31.87299823142217,
+    "gomito_busto_sx": 8.926374338448726,
+    "gomito_busto_dx": 119.64185270916263,
+    "inclinazione_busto": 38.09283727619537
+   },
+   "skate_point": [
+    207.36888718605042,
+    449.38555884361267
+   ]
+  },
+  {
+   "frame_number": 174,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 158.78741264169915,
+    "ginocchio_dx": 20.565692450085333,
+    "gomito_sx": 177.04462046263697,
+    "gomito_dx": 177.91947766009025,
+    "anca_sx": 64.75663410524737,
+    "anca_dx": 32.03237156629824,
+    "gomito_busto_sx": 5.862697777366046,
+    "gomito_busto_dx": 114.51991297935076,
+    "inclinazione_busto": 36.5886443252615
+   },
+   "skate_point": [
+    208.07209396362305,
+    450.340877532959
+   ]
+  },
+  {
+   "frame_number": 175,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 161.51077818442295,
+    "ginocchio_dx": 17.785800751585487,
+    "gomito_sx": 171.7670403909915,
+    "gomito_dx": 178.87746938299614,
+    "anca_sx": 72.49624298810603,
+    "anca_dx": 34.04752049981241,
+    "gomito_busto_sx": 3.4693179182822975,
+    "gomito_busto_dx": 105.69515062618416,
+    "inclinazione_busto": 30.058971048841855
+   },
+   "skate_point": [
+    206.679186185201,
+    452.28177340825397
+   ]
+  },
+  {
+   "frame_number": 176,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 164.624618569144,
+    "ginocchio_dx": 14.472454737349437,
+    "gomito_sx": 172.49471601030672,
+    "gomito_dx": 177.13020117386301,
+    "anca_sx": 82.42037666042859,
+    "anca_dx": 33.89770641949144,
+    "gomito_busto_sx": 5.917381654712839,
+    "gomito_busto_dx": 95.89815712299396,
+    "inclinazione_busto": 24.498574191433757
+   },
+   "skate_point": [
+    205.3283029794693,
+    454.73386092980707
+   ]
+  },
+  {
+   "frame_number": 177,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 168.70190328393994,
+    "ginocchio_dx": 5.4870952391849634,
+    "gomito_sx": 168.3315928747262,
+    "gomito_dx": 178.15238975071597,
+    "anca_sx": 94.13353649266674,
+    "anca_dx": 33.52537581528837,
+    "gomito_busto_sx": 14.68404493113905,
+    "gomito_busto_dx": 76.34465907945312,
+    "inclinazione_busto": 15.060236217503151
+   },
+   "skate_point": [
+    204.47135134538016,
+    457.8363333443801
+   ]
+  },
+  {
+   "frame_number": 178,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 176.52590006873768,
+    "ginocchio_dx": 3.97249594783493,
+    "gomito_sx": 165.31132363082833,
+    "gomito_dx": 176.91487515728588,
+    "anca_sx": 112.14166369750117,
+    "anca_dx": 35.943300726057174,
+    "gomito_busto_sx": 26.38831260669316,
+    "gomito_busto_dx": 60.190273236003804,
+    "inclinazione_busto": 4.0856166750743625
+   },
+   "skate_point": [
+    202.51511806911896,
+    459.7438141902288
+   ]
+  },
+  {
+   "frame_number": 179,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 177.91712872097446,
+    "ginocchio_dx": 10.570235363527072,
+    "gomito_sx": 163.93183300329562,
+    "gomito_dx": 177.92377953236732,
+    "anca_sx": 127.04579797732418,
+    "anca_dx": 39.94318327534152,
+    "gomito_busto_sx": 34.02934550635555,
+    "gomito_busto_dx": 45.9909226609436,
+    "inclinazione_busto": 2.581258631447804
+   },
+   "skate_point": [
+    198.95298618740503,
+    461.1515498459339
+   ]
+  },
+  {
+   "frame_number": 180,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 175.80934597699758,
+    "ginocchio_dx": 1.3175520794149531,
+    "gomito_sx": 161.08656225536404,
+    "gomito_dx": 172.80027493706953,
+    "anca_sx": 133.2590753145561,
+    "anca_dx": 49.683186285915745,
+    "gomito_busto_sx": 38.747499818419776,
+    "gomito_busto_dx": 30.87006841847656,
+    "inclinazione_busto": 9.422780613535103
+   },
+   "skate_point": [
+    197.7191292444865,
+    460.5855299631755
+   ]
+  },
+  {
+   "frame_number": 181,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 175.17049666732996,
+    "ginocchio_dx": 0.43313730347452034,
+    "gomito_sx": 161.0344535337308,
+    "gomito_dx": 172.1399801604826,
+    "anca_sx": 141.48826729146091,
+    "anca_dx": 56.39943957482703,
+    "gomito_busto_sx": 42.510447078000865,
+    "gomito_busto_dx": 18.057792585114207,
+    "inclinazione_busto": 15.405840060238939
+   },
+   "skate_point": [
+    197.6403285662333,
+    461.12214553356165
+   ]
+  },
+  {
+   "frame_number": 182,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 173.59720863678615,
+    "ginocchio_dx": 5.710593071697598,
+    "gomito_sx": 161.50357460064282,
+    "gomito_dx": 175.56265949369248,
+    "anca_sx": 148.45166404575875,
+    "anca_dx": 69.37290572563617,
+    "gomito_busto_sx": 44.26249005854568,
+    "gomito_busto_dx": 1.446238280355541,
+    "inclinazione_busto": 23.914362010052795
+   },
+   "skate_point": [
+    194.6349067290624,
+    461.39127720395726
+   ]
+  },
+  {
+   "frame_number": 183,
+   "tracking_state": "tracked",
+   "interpolated": false,
+   "angles": {
+    "ginocchio_sx": 169.38771791402922,
+    "ginocchio_dx": 11.068811687534623,
+    "gomito_sx": 160.9564698678077,
+    "gomito_dx": 175.91312114136122,
+    "anca_sx": 153.20848437674232,
+    "anca_dx": 73.7348056343366,
+    "gomito_busto_sx": 43.76097065966547,
+    "gomito_busto_dx": 11.182719089249915,
+    "inclinazione_busto": 26.024540456204736
+   },
+   "skate_point": [
+    193.68124511506824,
+    463.43793951471645
+   ]
+  }
+ ]
+}

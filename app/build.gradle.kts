@@ -25,5 +25,6 @@ android {
 }
 
 dependencies {
+    implementation(project(":core"))
     implementation("com.microsoft.onnxruntime:onnxruntime-android:1.19.2")
 }
