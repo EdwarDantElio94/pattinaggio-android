@@ -64,7 +64,7 @@ object SkprojReader {
         } ?: emptyList()
 
         val config = files["config.json"]?.let { String(it, Charsets.UTF_8) }
-        return Result(Project(info, manifest, frames, jumps, config), warnings)
+        return Result(Project(info, manifest, frames, jumps, config, files), warnings)
     }
 
     private fun parseObject(bytes: ByteArray): JsonObject =

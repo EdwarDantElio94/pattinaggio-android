@@ -43,6 +43,8 @@ class Project(
     val jumps: List<JumpMarker>,
     /** config.json grezzo (può non esserci); i campi sconosciuti si ignorano. */
     val configJson: String?,
+    /** Tutti i file dello zip così come letti: servono per riscrivere il progetto senza perdere nulla. */
+    val entries: Map<String, ByteArray> = emptyMap(),
 ) {
     val fps: Double get() = manifest.fps
     val byFrame: Map<Int, FrameRecord> by lazy { frames.associateBy { it.frameNumber } }

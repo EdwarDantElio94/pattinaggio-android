@@ -11,11 +11,17 @@ import android.view.Gravity
 import android.view.ViewGroup
 import android.widget.Button
 import android.widget.CheckBox
+import android.widget.EditText
+import android.app.AlertDialog
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
 import it.pattinaggio.core.Angles
+import it.pattinaggio.core.EditResult
+import it.pattinaggio.core.JumpEditor
+import it.pattinaggio.core.JumpMarker
 import it.pattinaggio.core.Jumps
+import it.pattinaggio.core.SkprojWriter
 import it.pattinaggio.core.Project
 import it.pattinaggio.core.SkprojReader
 import it.pattinaggio.core.Trajectory
@@ -35,10 +41,14 @@ class ViewerActivity : Activity() {
 
     private val reqProject = 2001
     private val reqVideo = 2002
+    private val reqSave = 2003
 
     private var project: Project? = null
     private var retriever: MediaMetadataRetriever? = null
     private var index = 0
+    private var jumps: List<JumpMarker> = emptyList()
+    private var pendingTakeoff: Int? = null
+    private var dirty = false
     private val flights = HashMap<Pair<Int, Int>, Trajectory.Flight>()
 
     private lateinit var status: TextView
@@ -91,6 +101,17 @@ class ViewerActivity : Activity() {
         }
         root.addView(nav)
 
+        val edit = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        fun eb(label: String, f: () -> Unit) = edit.addView(Button(this).apply {
+            text = label; textSize = 11f; setOnClickListener { f() }
+        }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+        eb("Stacco qui") { markTakeoff() }
+        eb("Atterraggio qui") { markLanding() }
+        eb("Nome") { renameJump() }
+        eb("Elimina") { deleteJump() }
+        eb("Salva copia") { saveCopy() }
+        root.addView(edit)
+
         val checks = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
         fun check(label: String, on: Boolean, f: (Boolean) -> Unit) = CheckBox(this).apply {
             text = label; isChecked = on; setTextColor(Color.WHITE); textSize = 12f
@@ -126,6 +147,7 @@ class ViewerActivity : Activity() {
         when (requestCode) {
             reqProject -> loadProject(uri)
             reqVideo -> loadVideo(uri)
+            reqSave -> writeCopy(uri)
         }
     }
 
@@ -144,7 +166,10 @@ class ViewerActivity : Activity() {
                     frameView.projectWidth = p.manifest.width
                     frameView.projectHeight = p.manifest.height
                     frameView.bitmap = null
-                    bar.jumps = p.jumps
+                    jumps = p.jumps
+                    pendingTakeoff = null
+                    dirty = false
+                    bar.jumps = jumps
                     bar.frameCount = p.frames.size
                     bar.current = 0
                     videoButton.isEnabled = true
@@ -186,6 +211,81 @@ class ViewerActivity : Activity() {
         }
     }
 
+    private fun applyEdit(r: EditResult, ok: String) {
+        when (r) {
+            is EditResult.Ok -> {
+                jumps = r.jumps; dirty = true; bar.jumps = jumps
+                status.text = "$ok (modifiche non ancora salvate: usa Salva copia)"
+                showFrame()
+            }
+            is EditResult.Rejected -> status.text = "Non fatto: ${r.reason}"
+        }
+    }
+
+    private fun curFrame(): Int? = project?.frames?.getOrNull(index)?.frameNumber
+
+    private fun markTakeoff() {
+        val f = curFrame() ?: return
+        val i = JumpEditor.indexAt(jumps, f)
+        if (i >= 0) applyEdit(JumpEditor.moveTakeoff(jumps, i, f), "Stacco spostato al fotogramma $f")
+        else { pendingTakeoff = f; status.text = "Stacco segnato al fotogramma $f: vai all'atterraggio e premi Atterraggio qui." }
+    }
+
+    private fun markLanding() {
+        val f = curFrame() ?: return
+        val i = JumpEditor.indexAt(jumps, f)
+        val pend = pendingTakeoff
+        if (pend != null && i < 0) {
+            val r = JumpEditor.add(jumps, pend, f)
+            if (r is EditResult.Ok) pendingTakeoff = null
+            applyEdit(r, "Salto aggiunto: $pend–$f")
+        } else if (i >= 0) {
+            applyEdit(JumpEditor.moveLanding(jumps, i, f), "Atterraggio spostato al fotogramma $f")
+        } else status.text = "Prima segna lo stacco con Stacco qui."
+    }
+
+    private fun renameJump() {
+        val f = curFrame() ?: return
+        val i = JumpEditor.indexAt(jumps, f)
+        if (i < 0) { status.text = "Mettiti dentro un salto (fra stacco e atterraggio) per cambiarne il nome."; return }
+        val input = EditText(this).apply { setText(jumps[i].name) }
+        AlertDialog.Builder(this).setTitle("Nome del salto").setView(input)
+            .setPositiveButton("OK") { _, _ -> applyEdit(JumpEditor.rename(jumps, i, input.text.toString()), "Nome cambiato") }
+            .setNegativeButton("Annulla", null).show()
+    }
+
+    private fun deleteJump() {
+        val f = curFrame() ?: return
+        val i = JumpEditor.indexAt(jumps, f)
+        if (i < 0) { status.text = "Mettiti dentro un salto per eliminarlo."; return }
+        AlertDialog.Builder(this).setTitle("Eliminare il salto?")
+            .setPositiveButton("Elimina") { _, _ -> applyEdit(JumpEditor.remove(jumps, i), "Salto eliminato") }
+            .setNegativeButton("Annulla", null).show()
+    }
+
+    private fun saveCopy() {
+        val p = project ?: return
+        val base = (p.info.videoName ?: "progetto").substringBeforeLast('.')
+        startActivityForResult(Intent(Intent.ACTION_CREATE_DOCUMENT).apply {
+            addCategory(Intent.CATEGORY_OPENABLE)
+            type = "application/octet-stream"
+            putExtra(Intent.EXTRA_TITLE, "$base.skproj")
+        }, reqSave)
+    }
+
+    private fun writeCopy(uri: Uri) {
+        val p = project ?: return
+        val snapshot = jumps
+        io.execute {
+            try {
+                contentResolver.openOutputStream(uri)!!.use { SkprojWriter.write(p, snapshot, it) }
+                runOnUiThread { dirty = false; status.text = "Copia salvata. Si apre anche con l'app Windows." }
+            } catch (t: Throwable) {
+                setStatus("Non riesco a salvare: ${t.message}")
+            }
+        }
+    }
+
     private fun goTo(i: Int) {
         val p = project ?: return
         index = i.coerceIn(0, p.frames.size - 1)
@@ -199,7 +299,7 @@ class ViewerActivity : Activity() {
         bar.current = index
         frameView.record = rec
         frameView.frameNumber = rec.frameNumber
-        val jump = Trajectory.activeJump(p.jumps, rec.frameNumber)
+        val jump = Trajectory.activeJump(jumps, rec.frameNumber)
         frameView.flight = jump?.let { j ->
             flights.getOrPut(j.takeoffFrame to j.landingFrame) { Trajectory.build(p.byFrame, j.takeoffFrame, j.landingFrame) }
         }
@@ -231,9 +331,9 @@ class ViewerActivity : Activity() {
         val sb = StringBuilder()
         sb.append(String.format(Locale.ROOT, "Fotogramma %d / %d  ·  %.2f s  ·  %.1f fps\n",
             rec.frameNumber, p.frames.size - 1, rec.frameNumber / p.fps, p.fps))
-        val jump = Trajectory.activeJump(p.jumps, rec.frameNumber)
+        val jump = Trajectory.activeJump(jumps, rec.frameNumber)
         if (jump != null) {
-            val n = p.jumps.indexOf(jump) + 1
+            val n = jumps.indexOf(jump) + 1
             val t = Jumps.flightTimeS(jump, p.fps)
             val h = Jumps.estimateHeight(t, p.fps)
             sb.append(String.format(Locale.ROOT, "%s: volo %d–%d, %.3f s", jump.displayName(n), jump.takeoffFrame, jump.landingFrame, t))
