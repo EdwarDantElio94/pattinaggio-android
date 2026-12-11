@@ -78,6 +78,10 @@ class ViewerActivity : Activity() {
         }
         buttons.addView(videoButton, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         buttons.addView(Button(this).apply {
+            text = "Analizza video"
+            setOnClickListener { startActivity(Intent(context, AnalysisActivity::class.java)) }
+        }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+        buttons.addView(Button(this).apply {
             text = "Misura modelli"
             setOnClickListener { startActivity(Intent(context, MainActivity::class.java)) }
         }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
@@ -129,6 +133,11 @@ class ViewerActivity : Activity() {
             LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, (150 * dp).toInt()))
 
         setContentView(root)
+
+        intent.getStringExtra("skproj_path")?.let { path ->
+            loadProjectFile(java.io.File(path))
+            intent.getStringExtra("video_uri")?.let { loadVideo(Uri.parse(it)) }
+        }
     }
 
     private fun pick(code: Int) {
@@ -153,11 +162,15 @@ class ViewerActivity : Activity() {
 
     private fun setStatus(s: String) = runOnUiThread { status.text = s }
 
-    private fun loadProject(uri: Uri) {
+    private fun loadProject(uri: Uri) = loadProjectFrom { contentResolver.openInputStream(uri)!! }
+
+    private fun loadProjectFile(f: java.io.File) = loadProjectFrom { f.inputStream() }
+
+    private fun loadProjectFrom(open: () -> java.io.InputStream) {
         setStatus("Leggo il progetto…")
         io.execute {
             try {
-                val result = contentResolver.openInputStream(uri)!!.use { SkprojReader.read(it) }
+                val result = open().use { SkprojReader.read(it) }
                 val p = result.project
                 runOnUiThread {
                     project = p

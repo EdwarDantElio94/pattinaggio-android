@@ -14,6 +14,10 @@
             </intent-filter>
         </activity>
         <activity
+            android:name=".AnalysisActivity"
+            android:label="Analizza video"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:label="Misura modelli"
             android:exported="false" />
