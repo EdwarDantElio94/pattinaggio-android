@@ -100,6 +100,12 @@ object SkprojReader {
             interpolated = derived?.get("interpolated")?.let { it.isJsonPrimitive && it.asBoolean } ?: false,
             keypoints = parseKeypoints(o.get("keypoints")),
             smoothed = parseKeypoints(derived?.get("smoothed_keypoints")),
+            timestampMs = o.dbl("timestamp_ms") ?: 0.0,
+            fps = o.dbl("fps") ?: 0.0,
+            bbox = o.get("bbox")?.takeIf { it.isJsonArray }?.asJsonArray?.mapNotNull {
+                if (it.isJsonPrimitive && it.asJsonPrimitive.isNumber) it.asDouble else null
+            } ?: emptyList(),
+            trackingSwitch = o.get("tracking_switch")?.let { it.isJsonPrimitive && it.asBoolean } ?: false,
         )
     }
 

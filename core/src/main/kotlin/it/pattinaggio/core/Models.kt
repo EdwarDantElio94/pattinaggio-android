@@ -12,6 +12,11 @@ data class FrameRecord(
     val keypoints: List<Keypoint>,
     /** Keypoint lisciati (derived.smoothed_keypoints), vuoti se assenti. */
     val smoothed: List<Keypoint>,
+    val timestampMs: Double = 0.0,
+    val fps: Double = 0.0,
+    /** (x1, y1, x2, y2) */
+    val bbox: List<Double> = emptyList(),
+    val trackingSwitch: Boolean = false,
 ) {
     /** Come il Python: i lisciati se ci sono, altrimenti i grezzi. */
     val effectiveKeypoints: List<Keypoint> get() = smoothed.ifEmpty { keypoints }
