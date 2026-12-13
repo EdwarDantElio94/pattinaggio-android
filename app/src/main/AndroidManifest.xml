@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
     <application
         android:allowBackup="false"
         android:label="Analisi Pattinaggio"
@@ -16,6 +19,10 @@
         <activity
             android:name=".AnalysisActivity"
             android:label="Analizza video"
+            android:exported="false" />
+        <activity
+            android:name=".LiveActivity"
+            android:label="Live"
             android:exported="false" />
         <activity
             android:name=".MainActivity"

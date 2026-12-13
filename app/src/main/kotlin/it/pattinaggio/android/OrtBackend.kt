@@ -18,7 +18,7 @@ import java.nio.FloatBuffer
  * Le dimensioni di ingresso si leggono dai modelli stessi, quindi vanno bene
  * sia le varianti leggere sia quelle pesanti.
  */
-class OrtBackend(detectorFile: File, poseFile: File, threads: Int = 4) : PoseBackend, AutoCloseable {
+class OrtBackend(detectorFile: File, poseFile: File, threads: Int = 4, detectorThreads: Int = threads) : PoseBackend, AutoCloseable {
 
     private val env = OrtEnvironment.getEnvironment()
     private val det: OrtSession
@@ -31,14 +31,14 @@ class OrtBackend(detectorFile: File, poseFile: File, threads: Int = 4) : PoseBac
     val poseW: Int
 
     init {
-        fun open(f: File): OrtSession {
+        fun open(f: File, threads: Int): OrtSession {
             val o = OrtSession.SessionOptions()
             o.setIntraOpNumThreads(threads)
             o.addXnnpack(mapOf("intra_op_num_threads" to threads.toString()))
             return env.createSession(f.absolutePath, o)
         }
-        det = open(detectorFile)
-        pose = open(poseFile)
+        det = open(detectorFile, detectorThreads)
+        pose = open(poseFile, threads)
         detInName = det.inputNames.first()
         poseInName = pose.inputNames.first()
         val ds = (det.inputInfo[detInName]!!.info as TensorInfo).shape

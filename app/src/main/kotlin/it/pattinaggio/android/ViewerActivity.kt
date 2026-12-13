@@ -77,15 +77,21 @@ class ViewerActivity : Activity() {
             setOnClickListener { pick(reqVideo) }
         }
         buttons.addView(videoButton, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-        buttons.addView(Button(this).apply {
+        root.addView(buttons)
+        val buttons2 = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        buttons2.addView(Button(this).apply {
             text = "Analizza video"
             setOnClickListener { startActivity(Intent(context, AnalysisActivity::class.java)) }
         }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-        buttons.addView(Button(this).apply {
+        buttons2.addView(Button(this).apply {
+            text = "Live"
+            setOnClickListener { startActivity(Intent(context, LiveActivity::class.java)) }
+        }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+        buttons2.addView(Button(this).apply {
             text = "Misura modelli"
             setOnClickListener { startActivity(Intent(context, MainActivity::class.java)) }
         }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-        root.addView(buttons)
+        root.addView(buttons2)
 
         status = TextView(this).apply { setTextColor(Color.LTGRAY); textSize = 13f; text = "Apri un progetto .skproj." }
         root.addView(status)
