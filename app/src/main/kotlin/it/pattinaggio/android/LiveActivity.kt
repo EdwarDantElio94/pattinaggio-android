@@ -40,6 +40,7 @@ class LiveActivity : ComponentActivity() {
     private var engine: LiveEngine? = null
     private var backend: OrtBackend? = null
     private val reqLiveModel = 4001
+    private val reqLiveDetector = 4003
     private val reqPermission = 4002
     private var poseName = ""
 
@@ -58,6 +59,12 @@ class LiveActivity : ComponentActivity() {
         message = TextView(this).apply { setTextColor(Color.WHITE); setBackgroundColor(Color.argb(150, 0, 0, 0)); setPadding(16, 8, 16, 8) }
         bottom.addView(message)
         bottom.addView(Button(this).apply {
+            text = "Scegli il rilevatore (yolox_tiny o yolox_m)"
+            setOnClickListener {
+                startActivityForResult(Intent(Intent.ACTION_OPEN_DOCUMENT).apply { addCategory(Intent.CATEGORY_OPENABLE); type = "*/*" }, reqLiveDetector)
+            }
+        })
+        bottom.addView(Button(this).apply {
             text = "Scegli il modello di posa per il Live (consigliato rtmpose-s)"
             setOnClickListener {
                 startActivityForResult(Intent(Intent.ACTION_OPEN_DOCUMENT).apply { addCategory(Intent.CATEGORY_OPENABLE); type = "*/*" }, reqLiveModel)
@@ -67,8 +74,11 @@ class LiveActivity : ComponentActivity() {
         setContentView(root)
 
         if (!detFile.exists() || !(liveFile.exists() || poseFile.exists())) {
-            message.text = "Mancano i modelli: scegli prima il rilevatore e la posa da \"Analizza video\" (o qui il modello di posa per il Live)."
-            if (!detFile.exists()) return
+            message.text = "Servono due modelli: il rilevatore (yolox) e la posa (rtmpose). " +
+                "Scegli quello che manca con i pulsanti qui sotto: " +
+                (if (!detFile.exists()) "manca il rilevatore. " else "") +
+                (if (!(liveFile.exists() || poseFile.exists())) "Manca la posa." else "")
+            return
         }
         ensureCameraThenStart()
     }
@@ -89,13 +99,14 @@ class LiveActivity : ComponentActivity() {
     @Deprecated("Deprecated in Java")
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
-        if (requestCode != reqLiveModel || resultCode != RESULT_OK) return
+        if ((requestCode != reqLiveModel && requestCode != reqLiveDetector) || resultCode != RESULT_OK) return
         val uri = data?.data ?: return
+        val dest = if (requestCode == reqLiveModel) liveFile else detFile
         message.text = "Copio il modello…"
         io.execute {
             try {
-                liveFile.parentFile!!.mkdirs()
-                contentResolver.openInputStream(uri)!!.use { i -> liveFile.outputStream().use { o -> i.copyTo(o) } }
+                dest.parentFile!!.mkdirs()
+                contentResolver.openInputStream(uri)!!.use { i -> dest.outputStream().use { o -> i.copyTo(o) } }
                 runOnUiThread { stopLive(); ensureCameraThenStart() }
             } catch (t: Throwable) {
                 runOnUiThread { message.text = "Non riesco a copiare il modello: ${t.message}" }
@@ -106,7 +117,10 @@ class LiveActivity : ComponentActivity() {
     private fun startLive() {
         val pose = if (liveFile.exists()) liveFile else poseFile
         poseName = if (liveFile.exists()) "modello Live" else "modello dell'analisi"
-        if (!detFile.exists() || !pose.exists()) { message.text = "Mancano i modelli."; return }
+        if (!detFile.exists() || !pose.exists()) {
+            message.text = "Manca " + (if (!detFile.exists()) "il rilevatore (yolox): scegli il file con il pulsante qui sotto." else "il modello di posa.")
+            return
+        }
         message.text = "Carico i modelli…"
         io.execute {
             try {
