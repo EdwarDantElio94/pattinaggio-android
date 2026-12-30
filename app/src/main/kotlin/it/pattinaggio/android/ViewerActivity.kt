@@ -14,9 +14,12 @@ import android.widget.CheckBox
 import android.widget.EditText
 import android.app.AlertDialog
 import android.widget.LinearLayout
+import android.widget.HorizontalScrollView
 import android.widget.ScrollView
+import android.widget.FrameLayout
 import android.widget.TextView
 import it.pattinaggio.core.Angles
+import it.pattinaggio.core.JumpStats
 import it.pattinaggio.core.EditResult
 import it.pattinaggio.core.JumpEditor
 import it.pattinaggio.core.JumpMarker
@@ -42,6 +45,7 @@ class ViewerActivity : Activity() {
     private val reqProject = 2001
     private val reqVideo = 2002
     private val reqSave = 2003
+    private val reqAnalysis = 2004
 
     private var project: Project? = null
     private var retriever: MediaMetadataRetriever? = null
@@ -56,6 +60,14 @@ class ViewerActivity : Activity() {
     private lateinit var bar: MarkersBar
     private lateinit var info: TextView
     private lateinit var videoButton: Button
+    private lateinit var chart: AngleChartView
+    private lateinit var infoScroll: ScrollView
+    private lateinit var chartPanel: LinearLayout
+    private lateinit var jumpsScroll: ScrollView
+    private lateinit var jumpsText: TextView
+    private var series: Map<String, DoubleArray> = emptyMap()
+    private var chartAngle = Angles.ALL_NAMES.first()
+    private val angleButtons = HashMap<String, Button>()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -68,36 +80,26 @@ class ViewerActivity : Activity() {
 
         val buttons = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
         buttons.addView(Button(this).apply {
+            text = "Analizza un video"
+            setOnClickListener { startActivityForResult(Intent(context, AnalysisActivity::class.java), reqAnalysis) }
+        }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1.3f))
+        buttons.addView(Button(this).apply {
             text = "Apri progetto"
             setOnClickListener { pick(reqProject) }
         }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         videoButton = Button(this).apply {
-            text = "Scegli video"
+            text = "Collega video"
             isEnabled = false
             setOnClickListener { pick(reqVideo) }
         }
         buttons.addView(videoButton, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         root.addView(buttons)
-        val buttons2 = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        buttons2.addView(Button(this).apply {
-            text = "Analizza video"
-            setOnClickListener { startActivity(Intent(context, AnalysisActivity::class.java)) }
-        }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-        buttons2.addView(Button(this).apply {
-            text = "Live"
-            setOnClickListener { startActivity(Intent(context, LiveActivity::class.java)) }
-        }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-        buttons2.addView(Button(this).apply {
-            text = "Misura modelli"
-            setOnClickListener { startActivity(Intent(context, MainActivity::class.java)) }
-        }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-        root.addView(buttons2)
 
-        status = TextView(this).apply { setTextColor(Color.LTGRAY); textSize = 13f; text = "Apri un progetto .skproj." }
+        status = TextView(this).apply { setTextColor(Color.LTGRAY); textSize = 13f; text = "Premi Analizza un video, oppure apri un progetto già analizzato." }
         root.addView(status)
 
         frameView = FrameView(this)
-        root.addView(frameView, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f))
+        root.addView(frameView, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, (resources.displayMetrics.heightPixels * 0.42).toInt()))
 
         bar = MarkersBar(this).apply { onSeek = { goTo(it) } }
         root.addView(bar, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT))
@@ -135,10 +137,43 @@ class ViewerActivity : Activity() {
         info = TextView(this).apply {
             setTextColor(Color.WHITE); textSize = 12f; typeface = android.graphics.Typeface.MONOSPACE
         }
-        root.addView(ScrollView(this).apply { addView(info) },
-            LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, (150 * dp).toInt()))
+        infoScroll = ScrollView(this).apply { addView(info) }
 
-        setContentView(root)
+        chart = AngleChartView(this).apply { onSeek = { goTo(it) } }
+        chartPanel = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        val sel = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        for (n in Angles.ALL_NAMES) {
+            val bt = Button(this).apply {
+                text = Angles.LABELS[n] ?: n; textSize = 11f; isAllCaps = false
+                setOnClickListener { chartAngle = n; refreshChart() }
+            }
+            angleButtons[n] = bt
+            sel.addView(bt)
+        }
+        chartPanel.addView(HorizontalScrollView(this).apply { addView(sel) })
+        chartPanel.addView(chart, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, (170 * dp).toInt()))
+
+        jumpsText = TextView(this).apply {
+            setTextColor(Color.WHITE); textSize = 11f; typeface = android.graphics.Typeface.MONOSPACE
+        }
+        jumpsScroll = ScrollView(this).apply { addView(jumpsText) }
+
+        val tabs = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        fun tab(label: String, which: Int) = tabs.addView(Button(this).apply {
+            text = label; isAllCaps = false; setOnClickListener { showTab(which) }
+        }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+        tab("Fotogramma", 0); tab("Grafico angoli", 1); tab("Salti", 2)
+        root.addView(tabs)
+
+        val panelBox = FrameLayout(this)
+        panelBox.addView(infoScroll); panelBox.addView(chartPanel); panelBox.addView(jumpsScroll)
+        root.addView(panelBox, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, (230 * dp).toInt()))
+        showTab(0)
+
+        setContentView(ScrollView(this).apply {
+            setBackgroundColor(Color.rgb(24, 24, 24))
+            addView(root)
+        })
 
         intent.getStringExtra("skproj_path")?.let { path ->
             loadProjectFile(java.io.File(path))
@@ -158,6 +193,13 @@ class ViewerActivity : Activity() {
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
         if (resultCode != RESULT_OK) return
+        if (requestCode == reqAnalysis) {
+            data?.getStringExtra("skproj_path")?.let { path ->
+                loadProjectFile(java.io.File(path))
+                data.getStringExtra("video_uri")?.let { loadVideo(Uri.parse(it)) }
+            }
+            return
+        }
         val uri = data?.data ?: return
         when (requestCode) {
             reqProject -> loadProject(uri)
@@ -188,13 +230,16 @@ class ViewerActivity : Activity() {
                     jumps = p.jumps
                     pendingTakeoff = null
                     dirty = false
+                    series = Angles.series(p.frames)
                     bar.jumps = jumps
                     bar.frameCount = p.frames.size
                     bar.current = 0
                     videoButton.isEnabled = true
                     val warn = if (result.warnings.isEmpty()) "" else "\n" + result.warnings.joinToString("\n")
                     status.text = "${p.info.videoName ?: "progetto"}: ${p.frames.size} fotogrammi, ${p.jumps.size} salti. " +
-                        "Ora scegli il video (oppure guarda subito lo scheletro).$warn"
+                        "Segna i salti con Stacco qui / Atterraggio qui per vedere tempo di volo e altezza.$warn"
+                    refreshChart()
+                    refreshJumps()
                     showFrame()
                 }
             } catch (t: Throwable) {
@@ -234,6 +279,7 @@ class ViewerActivity : Activity() {
         when (r) {
             is EditResult.Ok -> {
                 jumps = r.jumps; dirty = true; bar.jumps = jumps
+                refreshChart(); refreshJumps()
                 status.text = "$ok (modifiche non ancora salvate: usa Salva copia)"
                 showFrame()
             }
@@ -305,6 +351,45 @@ class ViewerActivity : Activity() {
         }
     }
 
+    private fun showTab(which: Int) {
+        infoScroll.visibility = if (which == 0) android.view.View.VISIBLE else android.view.View.GONE
+        chartPanel.visibility = if (which == 1) android.view.View.VISIBLE else android.view.View.GONE
+        jumpsScroll.visibility = if (which == 2) android.view.View.VISIBLE else android.view.View.GONE
+    }
+
+    private fun refreshChart() {
+        chart.values = series[chartAngle] ?: DoubleArray(0)
+        chart.jumps = jumps
+        chart.label = Angles.LABELS[chartAngle] ?: chartAngle
+        for ((n, b) in angleButtons) b.alpha = if (n == chartAngle) 1f else 0.6f
+    }
+
+    private fun refreshJumps() {
+        val p = project ?: return
+        if (jumps.isEmpty()) {
+            jumpsText.text = "Nessun salto segnato.\nVai al fotogramma dello stacco e premi Stacco qui, poi all'atterraggio e premi Atterraggio qui."
+            return
+        }
+        fun f(v: Double?) = if (v == null) "  -" else String.format(Locale.ROOT, "%3.0f", v)
+        val sb = StringBuilder()
+        for ((i, j) in jumps.withIndex()) {
+            val t = Jumps.flightTimeS(j, p.fps)
+            val h = Jumps.estimateHeight(t, p.fps)
+            sb.append(String.format(Locale.ROOT, "%s (fotogrammi %d-%d)\n", j.displayName(i + 1), j.takeoffFrame, j.landingFrame))
+            sb.append(String.format(Locale.ROOT, "Tempo di volo %.3f s", t))
+            Jumps.heightText(h)?.let { sb.append("  ·  altezza ").append(it) }
+            sb.append("\n")
+            sb.append("Angolo (gradi)        stacco  min  max  atterr.\n")
+            for (s in JumpStats.compute(series, p.frames, j)) {
+                val label = (Angles.LABELS[s.name] ?: s.name).take(20)
+                sb.append(String.format(Locale.ROOT, "%-20s  %5s %4s %4s  %5s\n", label, f(s.atTakeoff), f(s.min), f(s.max), f(s.atLanding)))
+            }
+            sb.append("\n")
+        }
+        sb.append("Min e max sono presi durante il volo. Gli angoli sono proiettati sull'immagine (2D). '-' = non calcolabile.")
+        jumpsText.text = sb.toString()
+    }
+
     private fun goTo(i: Int) {
         val p = project ?: return
         index = i.coerceIn(0, p.frames.size - 1)
@@ -324,6 +409,7 @@ class ViewerActivity : Activity() {
         }
         frameView.invalidate()
         info.text = infoText(p, index)
+        chart.current = index
 
         val r = retriever
         if (r != null) {

@@ -55,3 +55,24 @@ class EditorTest {
         }
     }
 }
+
+class StatsTest {
+    @Test
+    fun `minimo e massimo sul volo coincidono con i valori del Python`() {
+        val res = StatsTest::class.java.classLoader
+        val p = SkprojReader.read(res.getResourceAsStream("golden/CASSY_2Lo.skproj")!!).project
+        val exp = com.google.gson.JsonParser.parseString(res.getResourceAsStream("golden/expected.json")!!.readBytes().toString(Charsets.UTF_8)).asJsonObject
+        val series = Angles.series(p.frames)
+        val j = p.jumps[0]
+        val stats = JumpStats.compute(series, p.frames, j)
+        val frames = exp["frames"].asJsonArray
+        for (s in stats) {
+            val vals = frames.filter { it.asJsonObject["frame_number"].asInt in j.takeoffFrame..j.landingFrame }
+                .mapNotNull { f -> f.asJsonObject["angles"].asJsonObject[s.name].takeIf { !it.isJsonNull }?.asDouble }
+            if (vals.isEmpty()) { assertEquals(null, s.min); continue }
+            assertEquals(vals.min(), s.min!!, 0.001, s.name)
+            assertEquals(vals.max(), s.max!!, 0.001, s.name)
+        }
+        assertTrue(stats.any { it.atTakeoff != null })
+    }
+}

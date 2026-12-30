@@ -24,6 +24,29 @@ object Angles {
 
     val ALL_NAMES: List<String> = JOINTS.map { it.name } + "inclinazione_busto"
 
+    /** Nomi leggibili (come nel report Windows). */
+    val LABELS: Map<String, String> = mapOf(
+        "ginocchio_sx" to "Ginocchio sinistro",
+        "ginocchio_dx" to "Ginocchio destro",
+        "gomito_sx" to "Gomito sinistro",
+        "gomito_dx" to "Gomito destro",
+        "anca_sx" to "Anca sinistra",
+        "anca_dx" to "Anca destra",
+        "inclinazione_busto" to "Inclinazione busto",
+        "gomito_busto_sx" to "Gomito sx rispetto al busto",
+        "gomito_busto_dx" to "Gomito dx rispetto al busto",
+    )
+
+    /** Per ogni angolo, un valore per fotogramma (NaN dove non calcolabile). */
+    fun series(frames: List<FrameRecord>): Map<String, DoubleArray> {
+        val out = ALL_NAMES.associateWith { DoubleArray(frames.size) { Double.NaN } }
+        for ((i, r) in frames.withIndex()) {
+            val a = computeAll(r.effectiveKeypoints)
+            for (n in ALL_NAMES) a[n]?.let { out.getValue(n)[i] = it }
+        }
+        return out
+    }
+
     private fun angleAtVertex(a: Keypoint, v: Keypoint, c: Keypoint): Double? {
         val v1x = a.x - v.x
         val v1y = a.y - v.y

@@ -18,6 +18,23 @@ jobs:
           gradle-version: 8.9
       - name: Test del nucleo di calcolo (confronto con i file di prova)
         run: gradle :core:test --stacktrace
+      - name: Scarica i modelli (rilevatore e posa) e mettili dentro l'APK
+        run: |
+          set -e
+          mkdir -p app/src/main/assets/models /tmp/modelli
+          cd /tmp/modelli
+          BASE=https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk
+          curl -fL --retry 4 --retry-delay 5 -o det.zip "$BASE/yolox_tiny_8xb8-300e_humanart-6f3252f9.zip"
+          curl -fL --retry 4 --retry-delay 5 -o pose.zip "$BASE/rtmpose-m_simcc-body7_pt-body7-halpe26_700e-256x192-4d3e73dd_20230605.zip"
+          unzip -q det.zip -d det
+          unzip -q pose.zip -d pose
+          DET=$(find det -name '*.onnx' | head -n1)
+          POSE=$(find pose -name '*.onnx' | head -n1)
+          test -n "$DET" && test -n "$POSE"
+          cp "$DET" "$GITHUB_WORKSPACE/app/src/main/assets/models/rilevatore.onnx"
+          cp "$POSE" "$GITHUB_WORKSPACE/app/src/main/assets/models/posa.onnx"
+          ls -l "$GITHUB_WORKSPACE/app/src/main/assets/models"
+          sha256sum "$GITHUB_WORKSPACE"/app/src/main/assets/models/*.onnx
       - name: Compila l'APK di debug
         run: gradle assembleDebug --stacktrace
       - uses: actions/upload-artifact@v4

@@ -4,3 +4,6 @@ local.properties
 *.iml
 .idea/
 *.apk
+
+# i modelli si scaricano durante la compilazione (vedi .github/workflows/build.yml)
+app/src/main/assets/models/
