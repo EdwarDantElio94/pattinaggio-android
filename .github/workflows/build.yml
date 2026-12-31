@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -35,12 +38,34 @@ jobs:
           cp "$POSE" "$GITHUB_WORKSPACE/app/src/main/assets/models/posa.onnx"
           ls -l "$GITHUB_WORKSPACE/app/src/main/assets/models"
           sha256sum "$GITHUB_WORKSPACE"/app/src/main/assets/models/*.onnx
-      - name: Compila l'APK di debug
-        run: gradle assembleDebug --stacktrace
+      - name: Prepara la chiave di firma (se presente)
+        env:
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+        run: |
+          if [ -n "$SIGNING_KEY" ]; then
+            PASS="${SIGNING_KEY%%|*}"
+            echo "::add-mask::$PASS"
+            echo "${SIGNING_KEY#*|}" | base64 -d > "$RUNNER_TEMP/stabile.p12"
+            echo "KEYSTORE_FILE=$RUNNER_TEMP/stabile.p12" >> "$GITHUB_ENV"
+            echo "KEYSTORE_PASSWORD=$PASS" >> "$GITHUB_ENV"
+          else
+            echo "Nessuna chiave di firma: APK firmato con la chiave di prova (non aggiornabile)."
+          fi
+      - name: Compila l'APK
+        run: gradle assembleRelease -PbuildNumber=${{ github.run_number }} --stacktrace
       - uses: actions/upload-artifact@v4
         with:
-          name: apk-debug
-          path: app/build/outputs/apk/debug/*.apk
+          name: apk
+          path: app/build/outputs/apk/release/*.apk
+      - name: Pubblica la versione (solo se firmata con la chiave fissa)
+        if: env.KEYSTORE_FILE != '' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NOTE: ${{ github.event.head_commit.message }}
+        run: |
+          gh release create "build-${{ github.run_number }}" app/build/outputs/apk/release/app-release.apk \
+            --title "Versione ${{ github.run_number }}" \
+            --notes "$NOTE" --latest
       - uses: actions/upload-artifact@v4
         if: always()
         with:

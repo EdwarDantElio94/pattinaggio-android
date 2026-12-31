@@ -7,3 +7,7 @@ local.properties
 
 # i modelli si scaricano durante la compilazione (vedi .github/workflows/build.yml)
 app/src/main/assets/models/
+*.keystore
+*.p12
+*.jks
+firma_*

@@ -108,7 +108,7 @@ class ViewerActivity : Activity() {
         buttons.addView(videoButton, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         root.addView(buttons)
 
-        status = TextView(this).apply { setTextColor(Color.LTGRAY); textSize = 13f; text = "Premi Analizza un video, oppure apri un progetto già analizzato." }
+        status = TextView(this).apply { setTextColor(Color.LTGRAY); textSize = 13f; text = "Versione ${Updater.installedBuild(this@ViewerActivity)}. Premi Analizza un video, oppure apri un progetto già analizzato." }
         root.addView(status)
 
         frameView = FrameView(this)
@@ -190,6 +190,8 @@ class ViewerActivity : Activity() {
             setBackgroundColor(Color.rgb(24, 24, 24))
             addView(root)
         })
+
+        checkForUpdate()
 
         intent.getStringExtra("skproj_path")?.let { path ->
             loadProjectFile(java.io.File(path))
@@ -363,6 +365,46 @@ class ViewerActivity : Activity() {
                 runOnUiThread { dirty = false; status.text = "Copia salvata. Si apre anche con l'app Windows." }
             } catch (t: Throwable) {
                 setStatus("Non riesco a salvare: ${t.message}")
+            }
+        }
+    }
+
+    // ---------- aggiornamento automatico ----------
+
+    private fun checkForUpdate() {
+        io.execute {
+            val r = Updater.latest() ?: return@execute
+            if (r.build <= Updater.installedBuild(this)) return@execute
+            runOnUiThread {
+                if (isFinishing) return@runOnUiThread
+                AlertDialog.Builder(this)
+                    .setTitle("C'è una versione nuova")
+                    .setMessage("Disponibile la versione ${r.build} (hai la ${Updater.installedBuild(this)}). Vuoi scaricarla e installarla ora? Il download è di circa ${r.size / 1_000_000} MB.")
+                    .setPositiveButton("Aggiorna") { _, _ -> startUpdate(r) }
+                    .setNegativeButton("Più tardi", null)
+                    .show()
+            }
+        }
+    }
+
+    private fun startUpdate(r: Updater.Release) {
+        if (!Updater.canInstall(this)) {
+            AlertDialog.Builder(this)
+                .setTitle("Serve un permesso")
+                .setMessage("Per installare gli aggiornamenti Android chiede di consentirlo a questa app (una volta sola). Si apre la pagina giusta: attiva l'interruttore, torna indietro e riapri l'app.")
+                .setPositiveButton("Apri") { _, _ ->
+                    startActivity(Intent(android.provider.Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:$packageName")))
+                }
+                .setNegativeButton("Annulla", null).show()
+            return
+        }
+        io.execute {
+            try {
+                val f = Updater.download(this, r) { pct -> setStatus("Scarico l'aggiornamento… $pct%") }
+                setStatus("Installo l'aggiornamento: conferma quando Android lo chiede.")
+                Updater.install(this, f)
+            } catch (t: Throwable) {
+                setStatus("Aggiornamento non riuscito: ${t.message}")
             }
         }
     }
