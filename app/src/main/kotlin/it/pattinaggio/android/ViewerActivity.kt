@@ -7,6 +7,9 @@ import android.graphics.Color
 import android.media.MediaMetadataRetriever
 import android.net.Uri
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
+import android.os.Build
 import android.view.Gravity
 import android.view.ViewGroup
 import android.widget.Button
@@ -69,6 +72,16 @@ class ViewerActivity : Activity() {
     private var chartAngle = Angles.ALL_NAMES.first()
     private val angleButtons = HashMap<String, Button>()
 
+    // riproduzione
+    private val handler = Handler(Looper.getMainLooper())
+    private var playing = false
+    private var playStartNs = 0L
+    private var playStartIndex = 0
+    private var speed = 1.0
+    private var fetchBusy = false
+    private lateinit var playButton: Button
+    private lateinit var speedButton: Button
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val dp = resources.displayMetrics.density
@@ -101,16 +114,19 @@ class ViewerActivity : Activity() {
         frameView = FrameView(this)
         root.addView(frameView, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, (resources.displayMetrics.heightPixels * 0.42).toInt()))
 
-        bar = MarkersBar(this).apply { onSeek = { goTo(it) } }
+        bar = MarkersBar(this).apply { onSeek = { stopPlay(); goTo(it) } }
         root.addView(bar, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT))
 
         val nav = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER }
-        for ((label, step) in listOf("−10" to -10, "◀" to -1, "▶" to 1, "+10" to 10)) {
-            nav.addView(Button(this).apply {
-                text = label
-                setOnClickListener { goTo(index + step) }
-            }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-        }
+        fun navBtn(label: String, w: Float, f: () -> Unit) = Button(this).apply {
+            text = label; isAllCaps = false; textSize = 13f; setOnClickListener { f() }
+        }.also { nav.addView(it, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, w)) }
+        navBtn("−10", 1f) { stopPlay(); goTo(index - 10) }
+        navBtn("◀ 1", 1f) { stopPlay(); goTo(index - 1) }
+        playButton = navBtn("▶ Play", 1.5f) { togglePlay() }
+        navBtn("1 ▶", 1f) { stopPlay(); goTo(index + 1) }
+        navBtn("+10", 1f) { stopPlay(); goTo(index + 10) }
+        speedButton = navBtn("1x", 1f) { cycleSpeed() }
         root.addView(nav)
 
         val edit = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
@@ -139,7 +155,7 @@ class ViewerActivity : Activity() {
         }
         infoScroll = ScrollView(this).apply { addView(info) }
 
-        chart = AngleChartView(this).apply { onSeek = { goTo(it) } }
+        chart = AngleChartView(this).apply { onSeek = { stopPlay(); goTo(it) } }
         chartPanel = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         val sel = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
         for (n in Angles.ALL_NAMES) {
@@ -396,11 +412,12 @@ class ViewerActivity : Activity() {
         showFrame()
     }
 
-    private fun showFrame() {
+    private fun applyRecord() {
         val p = project ?: return
         if (p.frames.isEmpty()) return
         val rec = p.frames[index]
         bar.current = index
+        chart.current = index
         frameView.record = rec
         frameView.frameNumber = rec.frameNumber
         val jump = Trajectory.activeJump(jumps, rec.frameNumber)
@@ -409,26 +426,110 @@ class ViewerActivity : Activity() {
         }
         frameView.invalidate()
         info.text = infoText(p, index)
-        chart.current = index
+    }
 
-        val r = retriever
-        if (r != null) {
-            val req = frameRequest.incrementAndGet()
-            val frameNo = rec.frameNumber
-            val us = ((frameNo + 0.5) / p.fps * 1_000_000).toLong()
-            io.execute {
-                if (req != frameRequest.get()) return@execute  // nel frattempo l'utente è andato altrove
-                val bmp: Bitmap? = try {
-                    r.getFrameAtTime(us, MediaMetadataRetriever.OPTION_CLOSEST)
-                } catch (t: Throwable) { null }
-                runOnUiThread {
-                    if (req == frameRequest.get()) {
-                        frameView.bitmap = bmp
-                        frameView.invalidate()
-                    }
+    /** Fotogramma del video (ridotto se il video è grande: più veloce, lo scheletro è in coordinate del progetto). */
+    private fun grabFrame(r: MediaMetadataRetriever, p: Project, frameNo: Int): Bitmap? {
+        val us = ((frameNo + 0.5) / p.fps * 1_000_000).toLong()
+        return try {
+            val maxSide = 960
+            val w = p.manifest.width
+            val h = p.manifest.height
+            if (Build.VERSION.SDK_INT >= 27 && w > 0 && h > 0 && maxOf(w, h) > maxSide) {
+                val k = maxSide.toDouble() / maxOf(w, h)
+                r.getScaledFrameAtTime(us, MediaMetadataRetriever.OPTION_CLOSEST, (w * k).toInt(), (h * k).toInt())
+            } else r.getFrameAtTime(us, MediaMetadataRetriever.OPTION_CLOSEST)
+        } catch (t: Throwable) { null }
+    }
+
+    private fun showFrame() {
+        val p = project ?: return
+        if (p.frames.isEmpty()) return
+        applyRecord()
+        val r = retriever ?: return
+        val req = frameRequest.incrementAndGet()
+        val frameNo = p.frames[index].frameNumber
+        io.execute {
+            if (req != frameRequest.get()) return@execute  // nel frattempo l'utente è andato altrove
+            val bmp = grabFrame(r, p, frameNo)
+            runOnUiThread {
+                if (req == frameRequest.get()) {
+                    frameView.bitmap = bmp
+                    frameView.invalidate()
                 }
             }
         }
+    }
+
+    // ---------- riproduzione ----------
+
+    private fun togglePlay() { if (playing) stopPlay() else startPlay() }
+
+    private fun startPlay() {
+        val p = project ?: return
+        if (p.frames.size < 2) return
+        if (index >= p.frames.size - 1) { index = 0; applyRecord() }
+        frameRequest.incrementAndGet()   // annulla eventuali richieste di fotogramma in corso
+        playing = true
+        fetchBusy = false
+        playStartNs = System.nanoTime()
+        playStartIndex = index
+        playButton.text = "⏸ Pausa"
+        handler.post(tick)
+    }
+
+    private fun stopPlay() {
+        if (!playing) return
+        playing = false
+        handler.removeCallbacks(tick)
+        playButton.text = "▶ Play"
+        showFrame()   // allinea l'immagine al fotogramma in cui ci si è fermati
+    }
+
+    private fun cycleSpeed() {
+        val speeds = doubleArrayOf(0.25, 0.5, 1.0, 2.0)
+        speed = speeds[(speeds.indexOfFirst { it == speed } + 1) % speeds.size]
+        speedButton.text = if (speed == 1.0) "1x" else if (speed < 1) "${speed}x" else "2x"
+        if (playing) { playStartNs = System.nanoTime(); playStartIndex = index }
+    }
+
+    private val tick = object : Runnable {
+        override fun run() {
+            if (!playing) return
+            val p = project ?: return
+            val r = retriever
+            val last = p.frames.size - 1
+            val elapsed = (System.nanoTime() - playStartNs) / 1e9
+            val target = (playStartIndex + elapsed * p.fps * speed).toInt().coerceAtMost(last)
+            if (target != index && !fetchBusy) {
+                if (r == null) {            // senza video: solo scheletro, nessun ritardo
+                    index = target; applyRecord()
+                } else {
+                    // si mostra un fotogramma solo quando la sua immagine è pronta: scheletro e video restano insieme
+                    fetchBusy = true
+                    val frameNo = p.frames[target].frameNumber
+                    io.execute {
+                        val bmp = grabFrame(r, p, frameNo)
+                        runOnUiThread {
+                            fetchBusy = false
+                            if (playing) {
+                                index = target
+                                applyRecord()
+                                frameView.bitmap = bmp
+                                frameView.invalidate()
+                            }
+                        }
+                    }
+                }
+            }
+            if (target >= last && !fetchBusy && index >= last) { stopPlay(); return }
+            handler.postDelayed(this, 10)
+        }
+    }
+
+    override fun onPause() {
+        super.onPause()
+        stopPlay()
     }
 
     private fun infoText(p: Project, i: Int): String {
